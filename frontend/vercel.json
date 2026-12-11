@@ -3,15 +3,15 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://YOUR-RAILWAY-SERVICE.up.railway.app/api/:path*"
+      "destination": "https://prism-production-fc36cabf.up.railway.app/api/:path*"
     },
     {
       "source": "/sanctum/:path*",
-      "destination": "https://YOUR-RAILWAY-SERVICE.up.railway.app/sanctum/:path*"
+      "destination": "https://prism-production-fc36cabf.up.railway.app/sanctum/:path*"
     },
     {
       "source": "/up",
-      "destination": "https://YOUR-RAILWAY-SERVICE.up.railway.app/up"
+      "destination": "https://prism-production-fc36cabf.up.railway.app/up"
     },
     {
       "source": "/(.*)",
