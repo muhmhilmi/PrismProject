@@ -1,0 +1,13 @@
+{
+  "name": "prism",
+  "private": true,
+  "description": "Peluncur pengembangan PRISM: ML + backend + frontend dengan satu perintah",
+  "scripts": {
+    "start": "node scripts/prism.mjs start",
+    "dev": "node scripts/prism.mjs start",
+    "demo": "node scripts/prism.mjs demo"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,12 @@
+# Konteks build = root repo; hanya frontend/ & deploy/nginx ikut
+*
+!frontend/
+!deploy/nginx/
+
+frontend/node_modules
+frontend/dist
+frontend/coverage
+frontend/.env*
+**/*.xlsx
+**/*.xls
+**/*.csv

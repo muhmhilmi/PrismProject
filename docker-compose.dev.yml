@@ -1,0 +1,11 @@
+# Penimpa untuk UJI LOKAL di Docker Desktop (bukan untuk server):
+#   docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d
+# Port 80/443 laptop biasanya sudah dipakai (mis. Laravel Herd), jadi Nginx dibuka di
+# 8080 (HTTP) & 8443 (HTTPS), dan redirect HTTP → HTTPS membawa port 8443.
+services:
+  nginx:
+    ports: !override
+      - "8080:80"
+      - "8443:443"
+    environment:
+      PRISM_HTTPS_REDIRECT_PORT: ":8443"

@@ -1,0 +1,1679 @@
+{
+  "bahasa": {
+    "label": "Language",
+    "id": "Indonesian",
+    "en": "English"
+  },
+  "umum": {
+    "memuat": "Loading...",
+    "belumAdaData": "No data yet",
+    "kembaliKeBeranda": "Back to home",
+    "tutup": "Close",
+    "batal": "Cancel",
+    "menyimpan": "Saving...",
+    "memproses": "Processing...",
+    "mohonTunggu": "Please wait...",
+    "aktif": "Active",
+    "nonaktif": "Inactive",
+    "simpan": "Save"
+  },
+  "peran": {
+    "admin_hr": "HR Admin",
+    "pic_divisi": "Division PIC",
+    "pimpinan": "Management"
+  },
+  "menu": {
+    "masterDivisi": "Divisions",
+    "gantiPassword": "Change Password",
+    "logout": "Log out",
+    "label": "Main menu",
+    "dataset": "Excel Data",
+    "dataSaya": "Ready to Download",
+    "riwayatUnduhan": "Download History",
+    "auditLog": "Activity Trail",
+    "rekap": "Summary",
+    "dashboard": "Dashboard",
+    "aksesDivisi": "Division Access",
+    "distribusi": "Data Sharing",
+    "riwayatAktivitas": "Activity History",
+    "pernyataanKerahasiaan": "Confidentiality Statement",
+    "pengaturan": "Settings",
+    "akun": "Account menu",
+    "manajemenUser": "User Management",
+    "templatePernyataan": "Statement Template",
+    "unduhan": "Downloads",
+    "riwayatUnduhanSaya": "My Download History",
+    "daftarAkses": "Access List",
+    "permintaan": "Data Requests",
+    "kotakPermintaan": "Request Inbox",
+    "kamus": "Term Dictionary",
+    "anomali": "Unusual Downloads",
+    "katalog": "My Data Rights",
+    "permintaanSaya": "My Requests",
+    "bantuan": "Help"
+  },
+  "klasifikasi": {
+    "umum": "Low",
+    "pribadi": "Medium",
+    "sensitif": "High"
+  },
+  "tipeData": {
+    "teks": "Text",
+    "tanggal": "Date",
+    "angka": "Number"
+  },
+  "sumberAlias": {
+    "seed": "initial data",
+    "manual": "added by Admin",
+    "rename": "previous name",
+    "unggahan": "from upload",
+    "sistem": "built-in"
+  },
+  "kolom": {
+    "judul": "Columns",
+    "ringkasan": "{{total}} columns, {{aktif}} active",
+    "tombolTambah": "Add Column",
+    "cariPlaceholder": "Search column name, code, or old header name...",
+    "cariLabel": "Search columns",
+    "filter": {
+      "klasifikasiLabel": "Filter by classification",
+      "semuaKlasifikasi": "All classifications",
+      "statusLabel": "Filter by status",
+      "semuaStatus": "All statuses",
+      "perluDitinjau": "Needs review only",
+      "lembarLabel": "Filter data type",
+      "semuaLembar": "All data types"
+    },
+    "memuat": "Loading columns...",
+    "kosong": "No matching columns.",
+    "gagalDimuat": "Failed to load data.",
+    "kolom": {
+      "urutan": "#",
+      "nama": "Column Name",
+      "klasifikasi": "Classification",
+      "tipe": "Type",
+      "alias": "Other Names (Aliases)",
+      "paket": "Packages",
+      "status": "Status",
+      "aksi": "Actions"
+    },
+    "belumDitinjau": "Not reviewed yet",
+    "kolomKunci": "Employee key column",
+    "aliasLainnya": "+{{jumlah}} more",
+    "aksi": {
+      "ubah": "Edit",
+      "alias": "Aliases",
+      "nonaktifkan": "Deactivate",
+      "aktifkan": "Activate",
+      "kunciTidakBisaNonaktif": "The employee key column (NIP) cannot be deactivated."
+    },
+    "form": {
+      "judulTambah": "Add Column",
+      "judulUbah": "Edit Column",
+      "kode": "Column code: {{kode}} (fixed, cannot be changed)",
+      "nama": "Column name (as in the Excel header)",
+      "infoRename": "The old name \"{{nama}}\" will be kept as an alias, so files still using the old name are recognized.",
+      "klasifikasi": "Classification",
+      "tipeData": "Data type",
+      "urutan": "Order",
+      "urutanOtomatis": "Automatically last",
+      "keterangan": "Notes",
+      "simpan": "Save",
+      "kategori": "Category",
+      "dapatDifilter": "Can be used for row conditions & summaries",
+      "dapatDifilterInfo": "Only for category columns (grade, unit, position). PICs who hold this column can see its distinct values."
+    },
+    "alias": {
+      "judul": "Aliases: {{nama}}",
+      "penjelasan": "Excel headers with a name in this list are automatically recognized as this column, regardless of letter case or spacing.",
+      "namaResmi": "official name",
+      "tidakBisaHapus": "The column's official name cannot be removed from its aliases.",
+      "hapus": "Delete",
+      "label": "New alias",
+      "placeholder": "Another header name, e.g. Date of Birth",
+      "tambah": "Add"
+    },
+    "konfirmasi": {
+      "judulNonaktif": "Deactivate Column",
+      "pesanNonaktif": "Deactivate the column \"{{nama}}\"? It will not be imported from later files and will not be downloaded by any division.",
+      "judulAktif": "Activate Column",
+      "pesanAktif": "Reactivate the column \"{{nama}}\"?"
+    },
+    "berhasil": {
+      "ditambahkan": "Column added successfully.",
+      "diperbarui": "Column updated successfully.",
+      "dinonaktifkan": "The column \"{{nama}}\" has been deactivated.",
+      "diaktifkan": "The column \"{{nama}}\" has been activated."
+    },
+    "kembali": "Back to Datasets",
+    "jumlahHasil": "{{jumlah}} columns",
+    "daftar": "Column list"
+  },
+  "gantiPassword": {
+    "judul": "Change Password",
+    "wajib": "You must change your password before using PRISM. Use the temporary password given by HR Admin as the current password.",
+    "passwordLama": "Current password",
+    "passwordBaru": "New password",
+    "konfirmasi": "Repeat new password",
+    "aturan": "At least 12 characters, containing letters and numbers, and different from the current password.",
+    "konfirmasiBeda": "The new password confirmation does not match.",
+    "simpan": "Save Password",
+    "berhasil": "Password changed successfully."
+  },
+  "status": {
+    "aktif": "Active",
+    "nonaktif": "Inactive",
+    "draft": "Draft",
+    "siap": "Ready",
+    "terbit": "Published",
+    "dibatalkan": "Cancelled",
+    "ditarik": "Withdrawn",
+    "dicabut": "Revoked",
+    "selesai": "Finished",
+    "kedaluwarsa": "Download period ended"
+  },
+  "pagination": {
+    "label": "Page navigation",
+    "info": "{{dari}}–{{sampai}} of {{total}}",
+    "sebelumnya": "Previous",
+    "berikutnya": "Next"
+  },
+  "pengguna": {
+    "judul": "User Management",
+    "ringkasan": "{{total}} accounts match the filter",
+    "tombolTambah": "Add User",
+    "cariPlaceholder": "Search name or email...",
+    "cariLabel": "Search users",
+    "tombolCari": "Search",
+    "filter": {
+      "peranLabel": "Filter by role",
+      "semuaPeran": "All roles",
+      "divisiLabel": "Filter by division",
+      "semuaDivisi": "All divisions",
+      "statusLabel": "Filter by status",
+      "semuaStatus": "All statuses"
+    },
+    "memuat": "Loading users...",
+    "kosong": "No matching users.",
+    "gagalDimuat": "Failed to load data.",
+    "kolom": {
+      "nama": "Name",
+      "peran": "Role",
+      "divisi": "Division",
+      "status": "Status",
+      "loginTerakhir": "Last Login",
+      "aksi": "Actions"
+    },
+    "andaSendiri": "(You)",
+    "wajibGanti": "Must change password",
+    "belumPernahLogin": "Never",
+    "aksi": {
+      "ubah": "Edit",
+      "reset": "Reset Password",
+      "nonaktifkan": "Deactivate",
+      "aktifkan": "Activate"
+    },
+    "form": {
+      "judulTambah": "Add User",
+      "judulUbah": "Edit User",
+      "nama": "Full name",
+      "email": "Email",
+      "peran": "Role",
+      "pilihPeran": "Select a role",
+      "peranSendiri": "You cannot change the role of your own account.",
+      "divisi": "Division",
+      "pilihDivisi": "Select a division",
+      "password": "Initial password",
+      "konfirmasi": "Repeat initial password",
+      "aturanPassword": "At least 12 characters, containing letters and numbers. The user must change it at first login.",
+      "simpan": "Save"
+    },
+    "reset": {
+      "judul": "Reset Password",
+      "penjelasan": "Type a temporary password for {{nama}}. All login sessions of {{nama}} will be ended, and the password must be changed at the next login.",
+      "password": "Temporary password",
+      "konfirmasi": "Repeat temporary password",
+      "aturan": "At least 12 characters, containing letters and numbers. Give this password to the user directly.",
+      "tombol": "Reset Password"
+    },
+    "konfirmasi": {
+      "judulNonaktif": "Deactivate Account",
+      "pesanNonaktif": "Deactivate the account of {{nama}}? It will be signed out of all devices immediately and cannot log in.",
+      "judulAktif": "Activate Account",
+      "pesanAktif": "Reactivate the account of {{nama}}?"
+    },
+    "berhasil": {
+      "ditambahkan": "User added successfully. The password must be changed at first login.",
+      "diperbarui": "User details updated successfully.",
+      "dinonaktifkan": "The account of {{nama}} has been deactivated.",
+      "diaktifkan": "The account of {{nama}} has been activated.",
+      "direset": "The password of {{nama}} has been reset."
+    }
+  },
+  "error": {
+    "tidakBerwenang": "You are not authorized to open this page.",
+    "tidakDitemukan": "Page not found.",
+    "jaringan": "Unable to connect to the server.",
+    "fileTerlaluBesar": "The file exceeds the 100 MB limit.",
+    "sesiBerakhir": "Your session has ended. Please reload the page and try again.",
+    "terlaluBanyak": "Too many requests. Please try again shortly.",
+    "server": "A server error occurred. Please try again or contact HR Admin.",
+    "ditolakKode": "The server rejected the request (code {{code}}).",
+    "ditolakStatus": "The server rejected the request (status {{status}}). Please try again or contact HR Admin.",
+    "kode": "Code: {{code}}",
+    "server500": "Something went wrong while showing this page. Reload the page or go back home."
+  },
+  "login": {
+    "judul": "Welcome",
+    "email": "Email",
+    "password": "Password",
+    "masuk": "Sign in to PRISM",
+    "terlaluBanyak": "Too many login attempts. Please try again in 1 minute.",
+    "lupaPassword": "Forgot your password? Contact HR Admin for a reset.",
+    "label": "Internal sign-in",
+    "petunjuk": "Sign in with the email HR Admin registered for your PRISM account.",
+    "contohEmail": "name@pln.co.id",
+    "info": "Every sign-in and activity in PRISM, including IP address, is recorded automatically. Employee data is confidential and may only be used within your authority.",
+    "bantuan": "Access help",
+    "tampilkanPassword": "Show password",
+    "capsLock": "Caps Lock is on — passwords are case-sensitive."
+  },
+  "divisi": {
+    "judul": "Divisions",
+    "ringkasan": "{{total}} divisions registered, {{aktif}} active",
+    "formTambah": "Add Division",
+    "formUbah": "Edit Division",
+    "kodeOpsional": "Code (optional)",
+    "namaDivisi": "Division Name",
+    "tombolTambah": "Add Division",
+    "tombolSimpan": "Save",
+    "catatanRiwayat": "Name changes are recorded in the division history.",
+    "cariPlaceholder": "Search division name or code...",
+    "cariLabel": "Search divisions",
+    "filterStatus": "Filter by status",
+    "semuaStatus": "All statuses",
+    "memuat": "Loading divisions...",
+    "gagalDimuat": "Failed to load data.",
+    "tidakAdaYangCocok": "No matching divisions.",
+    "kolom": {
+      "no": "#",
+      "kode": "Code",
+      "nama": "Division Name",
+      "status": "Status",
+      "aksi": "Actions"
+    },
+    "aksiRiwayat": "History",
+    "aksiUbah": "Edit",
+    "aksiNonaktifkan": "Deactivate",
+    "aksiAktifkan": "Activate",
+    "konfirmasiNonaktifkan": "Are you sure you want to deactivate {{nama}}?",
+    "konfirmasiAktifkan": "Are you sure you want to activate {{nama}}?",
+    "berhasilDitambahkan": "Division added successfully.",
+    "berhasilDiperbarui": "Division updated successfully.",
+    "berhasilDinonaktifkan": "Division deactivated successfully.",
+    "berhasilDiaktifkan": "Division activated successfully.",
+    "riwayat": {
+      "judul": "Division Name History",
+      "memuat": "Loading history...",
+      "kosong": "No name changes yet.",
+      "berlakuMulai": "Effective From",
+      "namaLama": "Previous Name",
+      "namaBaru": "New Name",
+      "diubahOleh": "Changed By"
+    },
+    "jumlahHasil": "{{jumlah}} divisions",
+    "daftar": "Division list"
+  },
+  "checklist": {
+    "cari": "Search",
+    "terpilih": "{{terpilih}} of {{total}} selected",
+    "pilihSemua": "Select all shown ({{jumlah}})",
+    "hapusSemua": "Clear shown selections",
+    "tidakAda": "No matches.",
+    "judulGrup": "{{label}} ({{terpilih}}/{{total}} selected)"
+  },
+  "dataset": {
+    "judul": "Excel Data",
+    "penjelasan": "Monthly Excel files — employee data, LHKPN, or other data — shared with divisions according to their rights.",
+    "tombolUnggah": "Upload Data",
+    "memuat": "Loading datasets...",
+    "kosong": "No datasets yet",
+    "gagalDimuat": "Failed to load data.",
+    "tidakAdaYangCocok": "No datasets match the filter.",
+    "kolom": {
+      "judul": "Title",
+      "periode": "Period",
+      "status": "Status",
+      "baris": "Rows",
+      "diunggah": "Uploaded By",
+      "diterbitkan": "Published",
+      "aksi": "Actions",
+      "distribusi": "Active Distributions"
+    },
+    "filter": {
+      "status": "Filter status",
+      "semuaStatus": "All statuses",
+      "dari": "From",
+      "sampai": "To",
+      "periodeDari": "Period from",
+      "periodeSampai": "Period to"
+    },
+    "aksi": {
+      "lihat": "View",
+      "lanjutkan": "Continue"
+    },
+    "tombolKelolaKolom": "Manage Columns",
+    "tombolJenisData": "Manage Data Types",
+    "jenisData": "Data types in this file"
+  },
+  "unggah": {
+    "judul": "Upload Excel File",
+    "judulOtomatis": "Data {{periode}}",
+    "periode": "Period",
+    "judulDataset": "Dataset title",
+    "file": "choose a file",
+    "mengunggah": "Uploading file... {{persen}}%",
+    "membacaHeader": "Reading the column titles of every sheet...",
+    "bukanXlsx": "The file must be an Excel .xlsx file (not .xls, .csv, or .xlsm).",
+    "tarik": "Drag an .xlsx file here or",
+    "hapusFile": "Remove file {{nama}}",
+    "maks": "Max 100 MB, may contain many sheets",
+    "ubahJudul": "Edit title",
+    "ketentuan": {
+      "judul": "File requirements",
+      "header": "Row 1 of every sheet holds column titles, without merged cells.",
+      "nip": "Each sheet should have an NIP column so its data can be limited per employee. The Employee Data sheet must have NIP formatted as text.",
+      "format": ".xlsx format, up to 100 MB and 100 sheets; each sheet up to 20,000 rows and 300 columns.",
+      "sheet": "Each sheet is stored as its own data type and recognised by its sheet name."
+    }
+  },
+  "pemetaan": {
+    "judul": "Column Mapping",
+    "kolomKe": "column {{posisi}}",
+    "aksi": {
+      "kolom_baru": "Make it a new column",
+      "alias": "Alias of an existing column",
+      "abaikan": "Ignore (not imported)"
+    },
+    "namaResmi": "Official column name",
+    "klasifikasi": "Classification",
+    "tipeData": "Data type",
+    "kolomLama": "Existing column",
+    "pilihKolom": "Choose a column",
+    "hilang": "{{jumlah}} Master Columns are not in this file: {{kolom}}",
+    "status": {
+      "dikenal": "Recognized",
+      "nonaktif": "Inactive, not imported",
+      "kolom_baru": "Made a new column",
+      "alias": "Alias of an existing column",
+      "abaikan": "Ignored",
+      "baru": "Not decided yet"
+    },
+    "mengimpor": "Importing data... this can take up to 1 minute, do not close this page.",
+    "tabel": {
+      "kolomExcel": "Excel column",
+      "dipetakanKe": "Mapped to"
+    },
+    "kategori": "Category",
+    "tindakan": "Action",
+    "pilihTindakan": "Choose an action",
+    "siap": "Ready",
+    "belum": "Pending",
+    "dikenali": "{{dikenal}} of {{total}} columns recognized",
+    "perluTinjauan": "{{jumlah}} need review",
+    "lihatDikenali": "{{jumlah}} other columns",
+    "kebijakan": "High columns are downloaded only if in the division's package, require a statement, and are audited.",
+    "saranKlasifikasi": "Suggested from the header name: {{klasifikasi}}",
+    "saranMirip": "Similar to column “{{nama}}” ({{skor}}%). It may be the same column under a different header.",
+    "samakan": "Match",
+    "samakanDengan": "Match “{{header}}” to column “{{nama}}”"
+  },
+  "banyakSheet": {
+    "judul": "This file has {{count}} sheets",
+    "ringkas": "{{count}} sheet(s) need your decision. The other sheets are recognised and ready to import.",
+    "semuaDikenal": "All sheets are recognised. Take a quick look, then import.",
+    "daftar": "Sheet list",
+    "cari": "Search sheets…",
+    "posisi": "Sheet {{ke}} · {{kolom}} columns",
+    "keadaan": {
+      "kosong": "Empty · skipped",
+      "nonaktif": "{{nama}} (inactive) · skipped",
+      "lembarBaru": "New data type: {{nama}}",
+      "alias": "Same as {{nama}}",
+      "dilewati": "Skipped",
+      "perluKeputusan": "New sheet · needs a decision",
+      "kolomBaru": "{{nama}} · {{count}} new column heading(s)",
+      "dikenal": "Recognised"
+    },
+    "baru": {
+      "penjelasan": "PRISM does not know a sheet with this name yet. Tell it what this sheet holds so it is recognised automatically next month.",
+      "judulKolom": "{{count}} column headings in this sheet",
+      "lainnya": "and {{jumlah}} more",
+      "pertanyaan": "What should happen to this sheet?",
+      "namaJenis": "Data type name",
+      "jenisAda": "Target data type",
+      "pilihJenis": "Choose a data type",
+      "tanpaNip": "This sheet does not seem to have a NIP column. Its data is still saved, but it cannot be limited per employee, so it is not sent to divisions whose access is limited.",
+      "saranMirip": "This sheet name resembles data type “{{nama}}” ({{skor}}%). It may be the same data under a different sheet name.",
+      "samakan": "Match to {{nama}}"
+    },
+    "aksi": {
+      "lembar_baru": {
+        "judul": "New data type",
+        "arti": "Save it as a separate data type. All its columns come in as new columns rated High until you review them."
+      },
+      "alias": {
+        "judul": "Same as an existing data type",
+        "arti": "Choose this when the sheet was only renamed, e.g. “Training” is the same as “Training History”."
+      },
+      "abaikan": {
+        "judul": "Skip this sheet",
+        "arti": "The sheet is not saved. You will be asked again next month."
+      }
+    },
+    "dikenal": {
+      "sebagai": "Recognised as the “{{nama}}” data type.",
+      "kolomBaru": "{{count}} unknown column heading(s) in this sheet"
+    },
+    "nonaktif": "The “{{nama}}” data type is inactive, so this sheet is skipped. Activate it again in Manage Data Types if you need it.",
+    "kosong": "The first row of this sheet is empty (no column headings), so the sheet is skipped.",
+    "berikutnya": "Next: {{nama}}",
+    "tanpaPokok": "This file has no “{{nama}}” sheet — that is fine. When a division's access is limited to some employees, the limit uses the “{{nama}}” published for the same period (or the latest before it).",
+    "kebijakan": "New columns are always rated High until reviewed, and are only downloaded when they are in a division’s column package.",
+    "kemajuan": "{{selesai}} of {{total}} sheets decided",
+    "impor": "Import all sheets",
+    "tidakAdaDiimpor": "All sheets are skipped. Choose at least one sheet to import."
+  },
+  "jenisData": {
+    "judul": "Manage Data Types",
+    "penjelasan": "Each sheet in the monthly Excel file is stored as its own data type. Here you set which sheet names are recognised and which column holds the NIP.",
+    "memuat": "Loading data types…",
+    "nama": "Data type name",
+    "gantiNama": "Rename {{nama}}",
+    "pokok": "Core employee data — division employee conditions are built from these columns",
+    "jumlahKolom": "{{jumlah}} columns",
+    "perluDitinjau": "{{jumlah}} columns not yet reviewed",
+    "namaSheet": "Recognised sheet names",
+    "namaSheetArti": "A sheet with one of these names goes into this data type automatically.",
+    "tambahAlias": "Add another sheet name",
+    "tambahAliasContoh": "e.g. Training 2026",
+    "hapusAlias": "Remove sheet name {{nama}}",
+    "kolomNip": "NIP column",
+    "kolomNipArti": "Used to limit data to the employees a division may receive.",
+    "kolomNipPokok": "The core data NIP column is always the employee reference.",
+    "tanpaNip": "No NIP column",
+    "tanpaNipAkibat": "Without a NIP column, this data type is not sent to divisions whose access is limited to some employees.",
+    "berhasil": {
+      "nama": "Data type name saved",
+      "alias": "“{{nama}}” is now recognised",
+      "hapusAlias": "“{{nama}}” is no longer recognised",
+      "kunci": "NIP column saved",
+      "aktif": "{{nama}} activated",
+      "nonaktif": "{{nama}} deactivated"
+    },
+    "konfirmasi": {
+      "nonaktif": "Deactivate {{nama}}?",
+      "aktif": "Activate {{nama}}?",
+      "pesanNonaktif": "Sheets of this data type will be skipped from the next import. Earlier months do not change.",
+      "pesanAktif": "Sheets of this data type will be imported again from the next upload."
+    },
+    "tambah": "Add"
+  },
+  "progresImpor": {
+    "judul": "Importing data",
+    "antre": "Waiting in the queue…",
+    "sheet": "Sheet {{ke}} of {{total}}: {{nama}}",
+    "baris": "{{jumlah}} rows processed",
+    "penjelasan": "Large files are imported in the background. You may leave this page; the result is still saved.",
+    "gagal": "Import failed. Nothing was saved; fix the problem and import again.",
+    "selesai": "Import finished"
+  },
+  "isiFile": {
+    "judul": "File contents",
+    "penjelasan": "Each sheet is stored as its own data type.",
+    "kolomSheet": "Sheet",
+    "kolomJenis": "Data type",
+    "kolomBaris": "Rows",
+    "kolomKolom": "Columns",
+    "pilihSheet": "Show column mapping of sheet",
+    "tidakDiimpor": "Not imported",
+    "status": {
+      "dikenal": "Recognised",
+      "lembar_baru": "New data type",
+      "alias": "Matched",
+      "abaikan": "Skipped",
+      "nonaktif": "Inactive",
+      "baru": "Not decided"
+    }
+  },
+  "ringkasan": {
+    "judul": "Validation Summary",
+    "danLainnya": "and {{jumlah}} more",
+    "jumlahBaris": "Data rows",
+    "barisKosong": "Empty rows skipped",
+    "nipKosong": "Empty NIP",
+    "nipDuplikat": "Duplicate NIP rows",
+    "tanpaTemuan": "No findings. The data is ready to publish.",
+    "nipKosongDi": "Empty NIP in rows: {{baris}}",
+    "nipDuplikatPenjelasan": "{{jumlah}} row(s) share a NIP with another row.",
+    "nipDiBaris": "NIP {{nip}} in rows {{baris}}",
+    "tanggalPenjelasan": "Unreadable dates were stored as they are:",
+    "kolomDiBaris": "{{kolom}}: {{jumlah}} cell(s) (rows {{baris}})",
+    "presisiPenjelasan": "Numbers with 16 or more digits were already rounded by Excel (e.g. ID numbers stored as numbers):",
+    "kolomJumlah": "{{kolom}}: {{jumlah}} cell(s)",
+    "catatanVerifikasi": "Verification Notes"
+  },
+  "detail": {
+    "koneksiTerputus": "Connection lost. Reload the page to see the latest status.",
+    "memuat": "Loading dataset...",
+    "cobaLagi": "Try again",
+    "kembali": "Back to dataset list",
+    "periode": "Period {{periode}}",
+    "jumlahBaris": "{{jumlah}} rows",
+    "pelaku": {
+      "diunggah": "Uploaded by {{nama}} · {{waktu}}",
+      "diimpor": "Imported · {{waktu}}",
+      "diterbitkan": "Published by {{nama}} · {{waktu}}",
+      "ditutup": "Closed by {{nama}} · {{waktu}}"
+    },
+    "alasan": "Reason: {{alasan}}",
+    "aksi": {
+      "terbitkan": "Publish",
+      "batalkan": "Cancel Dataset",
+      "tarik": "Withdraw",
+      "kembali": "Cancel Draft"
+    },
+    "pernahDiunggah": "The exact same file was already uploaded as \"{{judul}}\". Make sure this is not a duplicate upload.",
+    "lihatDataset": "View that dataset",
+    "lihatDatasetTerbit": "View the published dataset",
+    "berhasil": {
+      "impor": "Import finished: {{jumlah}} rows saved. Check the validation summary before publishing.",
+      "terbitkan": "Dataset published and shared with {{jumlah}} division(s).",
+      "batalkan": "Dataset cancelled.",
+      "tarik": "Dataset withdrawn; {{jumlah}} active distribution(s) revoked."
+    },
+    "konfirmasi": {
+      "terbitkan": {
+        "judul": "Publish Dataset",
+        "pesan": "Publish \"{{judul}}\"? It is shared right away with {{jumlah}} division(s) that have recurring access, valid for 7 days. Once published, its contents cannot be changed and the uploaded file is deleted; corrections are made by withdrawing and replacing the dataset."
+      },
+      "batalkan": {
+        "judul": "Cancel Dataset",
+        "pesan": "Cancel \"{{judul}}\"? Its data and uploaded file will be deleted. This cannot be undone."
+      },
+      "tarik": {
+        "judul": "Withdraw Dataset",
+        "pesan": "Withdraw \"{{judul}}\"? No division can download it anymore. Its data is kept as a download trail. A replacement for the same period can then be published."
+      },
+      "kembali": {
+        "judul": "Back to Choose File",
+        "pesan": "Draft \"{{judul}}\" will be cancelled and its file deleted. You can then choose a file again."
+      }
+    },
+    "distribusi": {
+      "judul": "Distributions",
+      "ringkas": "{{aktif}} active · {{kedaluwarsa}} expired · {{dicabut}} revoked"
+    }
+  },
+  "mode": {
+    "recurring": "Automatic every month",
+    "sekali": "One time"
+  },
+  "konfirmasi": {
+    "alasan": "Reason",
+    "alasanInfo": "Required, {{min}}–{{maks}} characters ({{jumlah}} now). Recorded in the audit log."
+  },
+  "distribusi": {
+    "memuat": "Loading distributions...",
+    "kosong": "No distributions yet.",
+    "kolom": {
+      "dataset": "Dataset",
+      "divisi": "Division",
+      "paket": "Column Package",
+      "mode": "Mode",
+      "tersedia": "Available",
+      "berlaku": "Valid Until",
+      "status": "Status",
+      "unduhan": "Downloads"
+    }
+  },
+  "pemberian": {
+    "judul": "Division Access",
+    "penjelasan": "Which division receives which columns. Each access holds its own column package, so changing one division never changes another.",
+    "tombolBeri": "Add Access",
+    "memuat": "Loading division access...",
+    "kosong": "No matching division access.",
+    "divisiNonaktif": "Inactive division — does not receive new datasets",
+    "tab": {
+      "pemberian": "Access List",
+      "distribusi": "Distributions"
+    },
+    "filter": {
+      "divisi": "Filter division",
+      "semuaDivisi": "All divisions",
+      "mode": "Filter access type",
+      "semuaMode": "All access types",
+      "status": "Filter status",
+      "semuaStatus": "All statuses"
+    },
+    "kolom": {
+      "divisi": "Division",
+      "paket": "Column Package",
+      "jenis": "Access Type",
+      "masa": "Validity",
+      "status": "Status",
+      "aksi": "Actions"
+    },
+    "aksi": {
+      "nonaktifkan": "Deactivate",
+      "aktifkanKembali": "Reactivate",
+      "ubah": "Edit"
+    },
+    "konfirmasi": {
+      "judul": "Deactivate Access",
+      "pesan": "Deactivate {{divisi}}'s access? Data that can currently be downloaded becomes unavailable immediately, and future datasets are not shared.",
+      "judulAktif": "Reactivate Access",
+      "pesanAktif": "Reactivate {{divisi}}'s access? A new access is created with a copy of its column package and a new validity period. The deactivation stays on record."
+    },
+    "berhasil": {
+      "dicabut": "{{divisi}}'s access deactivated ({{jumlah}} active distribution(s) revoked too).",
+      "diberikan": "Access granted to {{jumlah}} division(s); {{distribusi}} can download the published dataset right away.",
+      "diaktifkan": "{{divisi}}'s access reactivated.",
+      "diubah": "{{divisi}}'s column package updated. It applies to the next download."
+    },
+    "form": {
+      "memuat": "Loading options...",
+      "kembali": "Division Access List",
+      "judul": "Add Division Access",
+      "mode": "How to share",
+      "info": {
+        "recurring": "Every time new monthly data is published, this division receives it automatically and can download it for 7 days. The latest published data is shared right away.",
+        "sekali": "Only the month you choose, downloadable for 7 days."
+      },
+      "dataset": "Dataset",
+      "pilihDataset": "Choose a published dataset",
+      "belumAdaTerbit": "No published datasets yet.",
+      "divisi": "Division Name",
+      "cariDivisi": "Search division name or code...",
+      "catatan": "Notes (optional)",
+      "catatanContoh": "e.g. Per memo 12/2026",
+      "simpan": "Add Access to {{jumlah}} Division(s)",
+      "bermasalah": {
+        "recurring_aktif": "{{divisi}} already receives data automatically every month.",
+        "distribusi_aktif": "{{divisi}} can already download this dataset."
+      },
+      "judulUbah": "Edit Division Access",
+      "penjelasan": "Choose only the columns the division truly needs (personal data minimization).",
+      "pilihDivisi": "Choose divisions",
+      "divisiTerpilih": "{{jumlah}} divisions selected",
+      "pilihField": "Choose data columns",
+      "legendaLabel": "Sensitivity color legend",
+      "sensitivitas": {
+        "umum": "Low sensitivity",
+        "pribadi": "Medium sensitivity",
+        "sensitif": "High sensitivity"
+      },
+      "simpanUbah": "Save Changes",
+      "terkunci": "The division and access mode cannot be changed. To change them, deactivate this access and create a new one.",
+      "konfirmasi": {
+        "judul": "Save Column Package Changes",
+        "pesan": "Changes apply only to the next download by {{divisi}}. Other divisions are not affected, and past downloads do not change."
+      },
+      "salin": {
+        "tombol": "Copy package from another division",
+        "judul": "Copy Column Package",
+        "sumber": "Source access",
+        "pilih": "Choose a division access",
+        "salin": "Copy",
+        "info": "The current field selection is replaced. The copied package stands alone, so later changes do not affect each other."
+      },
+      "pilihSemua": "Select all",
+      "kosongkan": "Clear",
+      "jumlahDipilih": "{{terpilih}} of {{total}} selected",
+      "cariField": "Search columns…",
+      "daftarField": "Column list",
+      "jumlahBarisFilter": "{{jumlah}} of {{total}} employees included, based on {{dataset}}."
+    },
+    "paket": {
+      "jumlah": "{{jumlah}} columns",
+      "lihat": "{{jumlah}} columns, see the column list for {{divisi}}",
+      "judul": "Column Package of {{divisi}}",
+      "memuat": "Loading column list...",
+      "nonaktif": "Inactive column, not included in downloads"
+    },
+    "masa": {
+      "sampaiDicabut": "Valid until revoked",
+      "belumAda": "No published dataset yet",
+      "terbaruSisa": "Latest dataset: {{jumlah}} day(s) left",
+      "terbaruKedaluwarsa": "Latest dataset: expired",
+      "terbaruDitarik": "Latest dataset: withdrawn",
+      "sisa": "{{jumlah}} day(s) left",
+      "kedaluwarsa": "Expired",
+      "ditarik": "Dataset withdrawn"
+    }
+  },
+  "dataSaya": {
+    "judul": "Ready to Download",
+    "penjelasan": "Data shared with your division — employee data, LHKPN, or other data. Every download requires agreeing to the confidentiality statement.",
+    "memuat": "Loading data...",
+    "kosong": "No data is available for your division to download yet.",
+    "bisaDiunduh": "Data available for download",
+    "jumlahKolom": "{{jumlah}} columns",
+    "tersedia": "Available {{waktu}}",
+    "berlakuSampai": "Valid until {{waktu}}",
+    "jumlahUnduhan": "Downloaded {{jumlah}} times by the division",
+    "sisaHari": "{{hari}} days {{jam}} hours left",
+    "sisaJam": "{{jam}} hours {{menit}} minutes left",
+    "sisaMenit": "{{menit}} minutes left",
+    "tombolUnduh": "Download",
+    "riwayat": "History of the last 90 days",
+    "dariPermintaan": "Request #{{nomor}}"
+  },
+  "pernyataanModal": {
+    "judul": "Download {{judul}}",
+    "judulMemuat": "Download Data",
+    "memuat": "Loading statement...",
+    "pernyataan": "Confidentiality statement (version {{versi}})",
+    "kolom": "{{jumlah}} columns for {{baris}} employees",
+    "daftarKolom": "Columns to download",
+    "tidakTersedia": "These columns are in the division's column package but not in the file for this period, so they are not included: {{kolom}}",
+    "tujuan": "Purpose of use",
+    "tujuanBantuan": "At least {{min}} characters; explain what this data will be used for.",
+    "setuju": "I have read and agree to the confidentiality statement above.",
+    "tombol": "Agree & Download",
+    "mengunduh": "Preparing file...",
+    "berhasil": "File downloaded. Your statement has been recorded.",
+    "diperbarui": "The statement was just updated by HR Admin. Read the latest text and tick the agreement again.",
+    "cakupan": "Your division's data scope: {{cakupan}}",
+    "langkah1": "The data you will receive",
+    "langkah2": "What will this data be used for?",
+    "langkah3": "Agree to the confidentiality statement",
+    "syaratPanjang": "At least {{min}} characters",
+    "syaratKata": "At least 3 different words",
+    "syaratCentang": "Tick the agreement below",
+    "belumLengkap": "Still needed:",
+    "contohTujuan": "Example: Reconciling bank account data for this month's performance bonus payment",
+    "suksesJudul": "File downloaded",
+    "suksesIsi": "Look for {{file}} in your computer's Downloads folder.",
+    "suksesIngat": "Keep the file somewhere safe, use it only for the purpose you wrote, and delete it when no longer needed.",
+    "selesai": "Done",
+    "sesuaikan": "Customize the file (optional)",
+    "sheet": "Sheet {{nama}}"
+  },
+  "riwayatUnduhan": {
+    "judul": "Download History",
+    "penjelasanSemua": "Every download with the agreed statement and stated purpose.",
+    "penjelasanDivisi": "Downloads by your division with the agreed statement.",
+    "memuat": "Loading download history...",
+    "kosong": "No downloads in this range yet.",
+    "filter": {
+      "dari": "From date",
+      "sampai": "To date",
+      "divisi": "Division",
+      "semuaDivisi": "All divisions",
+      "dataset": "Dataset",
+      "semuaDataset": "All datasets"
+    },
+    "kolom": {
+      "waktu": "Time",
+      "pengguna": "User",
+      "divisi": "Division",
+      "dataset": "Dataset",
+      "kolom": "Columns",
+      "tujuan": "Purpose",
+      "aksi": "Action"
+    },
+    "aksi": {
+      "detail": "Details"
+    },
+    "detail": {
+      "judul": "Download Details",
+      "waktu": "Time",
+      "pengguna": "User",
+      "tujuan": "Purpose of use",
+      "file": "File",
+      "perangkat": "IP & device",
+      "pernyataan": "Agreed statement (version {{versi}}, {{bahasa}})",
+      "kolom": "Downloaded columns ({{jumlah}} columns, {{baris}} rows)"
+    },
+    "lihatRekap": "View Summary",
+    "judulSaya": "My Download History",
+    "penanda": {
+      "difilter": "Filtered",
+      "tersamar": "Has masked columns",
+      "terenkripsi": "Encrypted"
+    }
+  },
+  "pernyataan": {
+    "judul": "Statement Template",
+    "penjelasan": "Text that must be accepted before downloading; every change is saved as a new version.",
+    "memuat": "Loading statements...",
+    "tombolBaru": "Create New Version",
+    "daftarVersi": "Statement versions",
+    "versi": "Version {{versi}}",
+    "dariSistem": "System",
+    "dipakai": "Used in {{jumlah}} downloads",
+    "teksId": "Indonesian",
+    "teksEn": "English",
+    "berhasil": "Version {{versi}} is active for subsequent downloads.",
+    "form": {
+      "judul": "New Version (Version {{versi}})",
+      "isi_id": "Indonesian text",
+      "isi_en": "English text",
+      "aturan": "At least {{min}} characters ({{jumlah}} now).",
+      "simpan": "Publish Version"
+    },
+    "konfirmasi": {
+      "judul": "Publish New Version",
+      "pesan": "Version {{versi}} will replace the active version for subsequent downloads."
+    }
+  },
+  "audit": {
+    "judul": "Activity Trail",
+    "penjelasan": "A trail of all activity in PRISM. View only; nothing can be changed or deleted.",
+    "memuat": "Loading audit log...",
+    "kosong": "No activity for this range and filter.",
+    "sistem": "System",
+    "kolom": {
+      "waktu": "Time",
+      "pengguna": "User",
+      "aksi": "Action",
+      "objek": "Object",
+      "ip": "IP"
+    },
+    "filter": {
+      "dari": "From date",
+      "sampai": "To date",
+      "bantuanTanggal": "Empty dates = last 7 days. The range can be at most 366 days.",
+      "semuaAksi": "All actions",
+      "aksiDipilih": "{{jumlah}} actions selected",
+      "cariAksi": "Search actions",
+      "pengguna": "User",
+      "semuaPengguna": "All users",
+      "objek": "Object type",
+      "semuaObjek": "All object types"
+    },
+    "detail": {
+      "kodeAksi": "Action code",
+      "metadata": "Metadata",
+      "tanpaMetadata": "No metadata."
+    },
+    "aksi": {
+      "login": "Login",
+      "login_gagal": "Failed login",
+      "logout": "Logout",
+      "password_diganti": "Password changed",
+      "password_direset": "Password reset",
+      "user_dibuat": "User created",
+      "user_diubah": "User updated",
+      "user_diaktifkan": "User activated",
+      "user_dinonaktifkan": "User deactivated",
+      "divisi_dibuat": "Division created",
+      "divisi_diubah": "Division updated",
+      "divisi_diseed": "Initial divisions created",
+      "divisi_diaktifkan": "Division activated",
+      "divisi_dinonaktifkan": "Division deactivated",
+      "kolom_dibuat": "Column created",
+      "kolom_diubah": "Column updated",
+      "kolom_diaktifkan": "Column activated",
+      "kolom_dinonaktifkan": "Column deactivated",
+      "kolom_alias_ditambah": "Column alias added",
+      "kolom_alias_dihapus": "Column alias removed",
+      "dataset_diunggah": "Dataset uploaded",
+      "dataset_diimpor": "Dataset imported",
+      "dataset_dilihat": "Dataset rows viewed",
+      "dataset_diterbitkan": "Dataset published",
+      "dataset_dibatalkan": "Dataset cancelled",
+      "dataset_ditarik": "Dataset withdrawn",
+      "akses_diberikan": "Access granted",
+      "akses_dicabut": "Access revoked",
+      "akses_diaktifkan_kembali": "Access reactivated",
+      "paket_kolom_dibuat": "Column package created",
+      "paket_kolom_diubah": "Column package updated",
+      "akses_selesai": "Access completed",
+      "distribusi_dibuat": "Distribution created",
+      "distribusi_kedaluwarsa": "Distribution expired",
+      "data_diunduh": "Data downloaded",
+      "unduh_ditolak": "Download rejected",
+      "pernyataan_template_dibuat": "Statement version created",
+      "agregasi_dilihat": "Aggregate summary viewed",
+      "data_dataset_dimusnahkan": "Dataset rows destroyed (retention)",
+      "kamus_dihapus": "Dictionary term removed",
+      "kamus_ditambah": "Dictionary term added",
+      "kualitas_dikonfirmasi": "Quality findings confirmed",
+      "permintaan_diajukan": "Data request submitted",
+      "permintaan_dibatalkan": "Data request cancelled",
+      "permintaan_disetujui": "Data request approved",
+      "permintaan_ditolak": "Data request rejected",
+      "template_unduh_dihapus": "Download template removed",
+      "template_unduh_disimpan": "Download template saved",
+      "lembar_dibuat": "Data type created",
+      "lembar_diubah": "Data type changed",
+      "lembar_diaktifkan": "Data type activated",
+      "lembar_dinonaktifkan": "Data type deactivated",
+      "lembar_kunci_diubah": "Data type NIP column changed",
+      "lembar_alias_ditambah": "Other sheet name added",
+      "lembar_alias_dihapus": "Other sheet name removed"
+    },
+    "objek": {
+      "User": "User",
+      "Divisi": "Division",
+      "MasterKolom": "Master Column",
+      "Dataset": "Dataset",
+      "PemberianAkses": "Access Grant",
+      "Distribusi": "Distribution",
+      "PernyataanUnduhan": "Download Evidence",
+      "PernyataanTemplate": "Statement Template",
+      "Lembar": "Data Type"
+    }
+  },
+  "beranda": {
+    "selamatDatang": "Hello, {{nama}}",
+    "admin": {
+      "datasetTerakhir": "Latest dataset",
+      "lihatDataset": "View details",
+      "belumAdaDataset": "No data yet. Start by uploading this month's Excel file.",
+      "unggah": "Upload Data",
+      "beriAkses": "Grant Access",
+      "perluDitinjau": "{{jumlah}} new columns from uploads have not had their classification reviewed (High for now).",
+      "tinjau": "Review now",
+      "semuaDitinjau": "All column classifications have been reviewed.",
+      "prioritas": "Priority action",
+      "prioritasJudul": "Upload this month's Excel file",
+      "prioritasIsi": "Employee data, LHKPN, or other data. Once imported and published, it is shared with divisions according to their column packages.",
+      "formatUnggah": "Supported format: .xlsx (max. 100 MB, many sheets allowed)"
+    },
+    "pimpinan": {
+      "bukaRekap": "Open Summary",
+      "riwayat": "Download History",
+      "laporanJudul": "Full report",
+      "laporanIsi": "Details per division and per person: who downloaded and for what purpose."
+    },
+    "pic": {
+      "dataSaya": "Ready to Download",
+      "siapDiunduh": "{{jumlah}} dataset(s) ready to download",
+      "belumAda": "No data available to download yet",
+      "bukaDataSaya": "See data ready to download",
+      "segeraBerakhir": "Ending soon (less than 48 hours)",
+      "dataTerbaru": "Latest data for your division",
+      "unduhSekarang": "Download now",
+      "lainnya": "+ {{jumlah}} more ready to download",
+      "belumAdaJudul": "No data to download yet",
+      "belumAdaIsi": "HR Admin shares employee data every month. You will get a notification (bell icon) as soon as it is ready.",
+      "diunduhDivisi": "Downloaded {{jumlah}} times by your division",
+      "belumDiunduh": "Not downloaded by your division yet",
+      "permintaanAktif": "{{jumlah}} of your data requests are being reviewed by HR Admin.",
+      "lihatPermintaan": "See status"
+    },
+    "subjudul": {
+      "admin_hr": "Manage and share PLN employee data securely, orderly, and under control.",
+      "pimpinan": "Monitor distribution and downloads of employee data across divisions.",
+      "pic_divisi": "Data shared with your division is here."
+    },
+    "stat": {
+      "dataset": "Monthly data published",
+      "datasetNilai": "{{jumlah}} Datasets",
+      "datasetKet": "Ready to download by authorised divisions",
+      "divisi": "Divisions with access",
+      "divisiNilai": "{{jumlah}} Divisions",
+      "divisiKet": "Including {{contoh}}",
+      "divisiKosong": "No active access grants yet",
+      "unduhan": "Downloads in the last 7 days",
+      "unduhanNilai": "{{jumlah}} Times",
+      "unduhanKet": "Every download is recorded with its purpose",
+      "satuanDataset": "months",
+      "satuanDivisi": "divisions",
+      "satuanUnduhan": "times"
+    },
+    "aktivitas": {
+      "judul": "Recent activity",
+      "penjelasan": "Who recently uploaded, published, shared, and downloaded data.",
+      "kosong": "No activity yet.",
+      "rincian": "View details",
+      "semua": "View all activity history",
+      "versi": "version {{versi}}",
+      "aksi": {
+        "data_diunduh": "downloaded",
+        "dataset_diunggah": "uploaded dataset",
+        "dataset_diterbitkan": "published",
+        "dataset_dibatalkan": "cancelled dataset",
+        "dataset_ditarik": "withdrew dataset",
+        "akses_diberikan": "granted access to",
+        "akses_dicabut": "revoked access of",
+        "pernyataan_template_dibuat": "published confidentiality statement",
+        "permintaan_diajukan": "submitted data request",
+        "permintaan_disetujui": "approved data request",
+        "permintaan_ditolak": "rejected data request"
+      }
+    },
+    "permintaanMenunggu": "{{jumlah}} data requests awaiting a decision",
+    "anomali": "{{jumlah}} unusual downloads in the last 30 days",
+    "panduan": {
+      "pic_divisi": [
+        {
+          "judul": "See data ready to download",
+          "isi": "Every month HR Admin shares the latest employee data with your division.",
+          "tombol": "Open"
+        },
+        {
+          "judul": "Write the purpose & agree",
+          "isi": "Before downloading, write what the data is for and agree to keep it confidential."
+        },
+        {
+          "judul": "Download within 7 days",
+          "isi": "The Excel file is saved in your Downloads folder. Keep it somewhere safe."
+        },
+        {
+          "judul": "Need other data? Make a request",
+          "isi": "Describe what you need in plain words; HR Admin will approve or reject it.",
+          "tombol": "Request"
+        }
+      ],
+      "admin_hr": [
+        {
+          "judul": "Upload the monthly Excel file",
+          "isi": "Export employee data from SAP, then upload the file here.",
+          "tombol": "Upload"
+        },
+        {
+          "judul": "Check, then publish",
+          "isi": "PRISM checks the columns and data quality. Once published, divisions can download it.",
+          "tombol": "See data"
+        },
+        {
+          "judul": "Set division access",
+          "isi": "Decide which columns each division receives.",
+          "tombol": "Set access"
+        },
+        {
+          "judul": "Respond to data requests",
+          "isi": "Approve or reject PIC requests; suggested criteria are already prepared.",
+          "tombol": "Open"
+        }
+      ],
+      "pimpinan": [
+        {
+          "judul": "See the sharing summary",
+          "isi": "Which divisions have and have not downloaded this month's data.",
+          "tombol": "Open summary"
+        },
+        {
+          "judul": "Check unusual downloads",
+          "isi": "Downloads with a pattern worth checking, e.g. late at night.",
+          "tombol": "Check"
+        },
+        {
+          "judul": "Browse the activity trail",
+          "isi": "Who did what and when, complete and tamper-proof.",
+          "tombol": "Open"
+        }
+      ],
+      "judul": "Start here",
+      "penjelasan": "The main steps for your role, from start to finish.",
+      "sembunyikan": "Hide guide",
+      "tampilkan": "Show the step-by-step guide",
+      "langkah": "Step {{nomor}}"
+    },
+    "pintasan": {
+      "judul": "What you can do",
+      "katalog": {
+        "judul": "See my data rights",
+        "isi": "Which columns your division may receive and what they mean."
+      },
+      "permintaan": {
+        "judul": "Request more data",
+        "isi": "Ask for data beyond what you normally receive."
+      },
+      "riwayat": {
+        "judul": "My download history",
+        "isi": "Every file you have downloaded and its purpose."
+      }
+    },
+    "tren": {
+      "judul": "Downloads per month",
+      "penjelasan": "Number of files downloaded by all divisions, last 6 months.",
+      "ringkasan": "Downloads per month: {{daftar}}"
+    },
+    "tindakan": {
+      "judul": "Needs your action",
+      "beres": "All clear — nothing is waiting for you.",
+      "permintaan": {
+        "judul": "{{jumlah}} data requests awaiting a decision",
+        "isi": "Division PICs are waiting. PRISM has prepared suggested criteria; you only need to check them.",
+        "tombol": "Review requests",
+        "isiPimpinan": "Awaiting HR Admin's decision. You can view what was requested.",
+        "tombolPimpinan": "View requests"
+      },
+      "anomali": {
+        "judul": "{{jumlah}} unusual downloads (30 days)",
+        "isi": "For example downloaded late at night or many times in an hour. They are still valid; just take a look.",
+        "tombol": "Check",
+        "isiPimpinan": "For example downloaded late at night or many times in an hour. Still valid; worth checking with HR Admin."
+      },
+      "kolom": {
+        "judul": "{{jumlah}} columns not yet reviewed for sensitivity",
+        "isi": "Decide whether each column is Low, Medium or High before sharing it.",
+        "tombol": "Review columns"
+      },
+      "terbit": {
+        "judul": "{{judul}} is uploaded but not published yet",
+        "isi": "Divisions cannot download it yet. Check the validation results, then publish.",
+        "tombol": "Continue"
+      },
+      "judulPimpinan": "Needs attention"
+    }
+  },
+  "rekap": {
+    "judul": "Summary",
+    "penjelasan": "Monitoring of data distribution and downloads. Click a division or user name to see their download history.",
+    "memuat": "Loading summary...",
+    "kosong": "No published dataset yet.",
+    "belumMengunduh": "Not downloaded yet",
+    "ringkasan": {
+      "datasetTerbaru": "Latest published data",
+      "terbitPada": "Published {{waktu}} · {{baris}} rows",
+      "sudahUnduh": "Divisions that downloaded",
+      "dariTotal": "{{sudah}} of {{total}}",
+      "belumUnduh": "{{jumlah}} not downloaded · {{aktif}} can still download",
+      "unduhan30": "Downloads in the last 30 days",
+      "semuaDataset": "Across all monthly data",
+      "penggunaAktif": "Active users",
+      "akunAktif": "Accounts that can log in"
+    },
+    "tab": {
+      "divisi": "By Division",
+      "pengguna": "By Person"
+    },
+    "filter": {
+      "dataset": "Dataset",
+      "dari": "From date",
+      "sampai": "To date",
+      "bantuanTanggal": "Empty dates = last 30 days."
+    },
+    "kosongTab": {
+      "divisi": "This dataset has not been shared with any division.",
+      "pengguna": "No downloads in this range yet."
+    },
+    "kolomDivisi": {
+      "divisi": "Division",
+      "paket": "Column Package",
+      "status": "Status",
+      "berlakuSampai": "Valid Until",
+      "unduhan": "Downloads",
+      "terakhir": "Last Downloaded By"
+    },
+    "kolomPengguna": {
+      "pengguna": "User",
+      "divisi": "Division",
+      "unduhan": "Downloads",
+      "dataset": "Distinct Datasets",
+      "terakhir": "Last Download"
+    }
+  },
+  "layout": {
+    "tagline": "Personnel Records Information Sharing & Management",
+    "ciutkanMenu": "Collapse menu",
+    "lebarkanMenu": "Expand menu",
+    "lewatiKeKonten": "Skip to main content",
+    "menu": "Menu",
+    "bukaMenu": "Open menu",
+    "tutupMenu": "Close menu"
+  },
+  "auth": {
+    "portal": "Internal portal of PT PLN (Persero)",
+    "lencana": "Employee data distribution, PLN Head Office",
+    "judul": "Employee data distribution that is <sorot>secure</sorot>, <sorot>controlled</sorot>, and accountable.",
+    "deskripsi": "One place to share monthly employee data with divisions: each division receives only the columns it is authorised for, every download requires a confidentiality statement, and all activity is recorded.",
+    "fitur": {
+      "kolom": {
+        "judul": "Only the columns needed",
+        "isi": "Each division only receives the data columns it is entitled to, and personal data can be masked."
+      },
+      "audit": {
+        "judul": "Every action is recorded",
+        "isi": "Who downloaded what, when and why is recorded automatically, and the record cannot be edited or deleted."
+      },
+      "pernyataan": {
+        "judul": "Confidentiality Statement",
+        "isi": "Every download requires agreeing to the confidentiality statement and stating its purpose. Data access is time-limited."
+      }
+    },
+    "hakCipta": "© {{tahun}} PT PLN (Persero) — PRISM"
+  },
+  "kategoriKolom": {
+    "alamat_kontak": "Address & Contact",
+    "data_pribadi": "Personal Data",
+    "data_tambahan": "Additional Data (ADT)",
+    "disiplin": "Discipline",
+    "identitas_organisasi": "Identity & Basic Organization",
+    "jenjang_posisi": "Level, Grade & Position",
+    "metadata": "System/Process Metadata",
+    "payroll": "Payroll & Finance",
+    "riwayat_kepegawaian": "Employment History & Status",
+    "struktur_organisasi": "Organization Structure (Hierarchy)",
+    "lainnya": "Other"
+  },
+  "tahapUnggah": {
+    "label": "Dataset upload steps",
+    "tahap": "Step {{nomor}}",
+    "pilihBerkas": "Choose Excel File",
+    "validasiKolom": "Check & Validate Columns",
+    "selesai": "Done",
+    "kembali": "Back",
+    "lanjut": "Next"
+  },
+  "selesaiUnggah": {
+    "siap": "Data imported",
+    "terbit": "Published to {{jumlah}} division(s)",
+    "jumlahBaris": "Data rows",
+    "kolomTerpetakan": "Mapped columns",
+    "temuan": "Validation findings",
+    "aturAkses": "Set Up Division Access",
+    "lihatDetail": "View dataset details",
+    "jumlahPegawai": "Employees (core data)"
+  },
+  "notifikasi": {
+    "label": "Notifications",
+    "labelBelumDibaca": "Notifications, {{jumlah}} unread",
+    "judul": "Notifications",
+    "bacaSemua": "Mark all as read",
+    "kosong": "No notifications yet.",
+    "baru": "New",
+    "jenis": {
+      "dataset_tersedia": "{{judul}} is ready for your division to download until {{berlaku}}.",
+      "akses_segera_berakhir": "Access to {{judul}} ends {{berlaku}} and your division has not downloaded it.",
+      "akses_dicabut": "One of your division's data accesses was revoked by the HR Admin.",
+      "dataset_ditarik": "{{judul}} was withdrawn by the HR Admin; downloads for it have stopped.",
+      "permintaan_baru": "Request #{{nomor}} ({{jenisPermintaan}}) from {{divisi}} awaits a decision.",
+      "permintaan_disetujui": "Request #{{nomor}} ({{jenisPermintaan}}) was approved.",
+      "permintaan_ditolak": "Request #{{nomor}} ({{jenisPermintaan}}) was rejected. See the reason in My Requests.",
+      "anomali_unduhan": "Download by {{nama}} ({{divisi}}) was flagged: {{anomali}}."
+    }
+  },
+  "filter": {
+    "judul": "Limit which employees are shared (optional)",
+    "tidakAdaKolom": "No columns are marked as filterable yet.",
+    "semuaBaris": "All employees are shared.",
+    "atau": "or",
+    "dan": "and",
+    "kelompokKe": "Condition group {{nomor}}",
+    "labelKelompok": "Group label (e.g. criterion from the request)",
+    "hapusKelompok": "Remove group {{nomor}}",
+    "kolom": "Column",
+    "operator": "Operator",
+    "op": {
+      "sama": "equals",
+      "mengandung": "contains"
+    },
+    "nilaiDipilih": "Selected values for {{kolom}}",
+    "hapusNilai": "Remove {{nilai}}",
+    "tambahNilai": "Add value",
+    "pilihNilai": "Choose or type a value",
+    "ketikPotongan": "Type part of a word",
+    "tambah": "Add",
+    "hapusSyarat": "Remove condition",
+    "tambahSyaratDan": "Add condition (AND)",
+    "tambahKelompokAtau": "Add group (OR)",
+    "tambahKelompok": "Add a limit",
+    "saranNilai": "Suggested values",
+    "nilaiTidakAda": "“{{nilai}}” is not in the data. Choose from the suggestions.",
+    "lewatSinonim": "matches “{{frasa}}”"
+  },
+  "sesuaikan": {
+    "judul": "Customise file contents",
+    "tutup": "Close",
+    "opsional": "Optional",
+    "pakaiTemplate": "Use template",
+    "pilihTemplate": "Choose a template…",
+    "kolom": "Columns ({{jumlah}} of {{total}})",
+    "tersamar": "Masked",
+    "filter": "Filter rows",
+    "menghitung": "Counting rows…",
+    "jumlahBaris": "The file will contain {{jumlah}} rows.",
+    "simpanSebagai": "Save these settings as a template",
+    "contohNama": "E.g. Monthly LHKPN recap",
+    "simpanTemplate": "Save",
+    "templateTersimpan": "Template “{{nama}}” saved.",
+    "templateGagal": "Template could not be saved."
+  },
+  "agregasi": {
+    "judul": "Employee count summary",
+    "hitung": "Calculate",
+    "tombol": "Summary",
+    "bantuan": "See employee counts per group without downloading per-person data",
+    "penjelasan": "Only employee counts per group, no per-person data. Groups with fewer than {{ambang}} people are hidden so nobody can be identified. Recorded in the audit log.",
+    "tidakAdaKolom": "Your division's package has no columns that can be summarised.",
+    "kelompokkan": "Group by",
+    "laluPer": "Then by (optional)",
+    "tanpa": "—",
+    "total": "Total {{jumlah}} employees",
+    "jumlah": "Count",
+    "disembunyikan": "Hidden because the group is too small"
+  },
+  "katalog": {
+    "judul": "My Data Rights",
+    "penjelasan": "Data your division is authorised to receive, the meaning of each column, and which employees it covers.",
+    "ajukan": "Submit a request",
+    "kesegaran": "Latest data: period {{periode}}, published {{waktu}}.",
+    "kewenangan": "Current division authorisation",
+    "belumAda": "Your division has no data access yet.",
+    "dariPermintaan": "From a request",
+    "cakupan": "Employees included",
+    "semuaBaris": "All employees",
+    "daftarKolom": "Column list",
+    "kolom": "Column",
+    "arti": "Meaning",
+    "sensitivitas": "Sensitivity",
+    "butuhLain": "Need other data?",
+    "butuhLainPenjelasan": "Describe what you need in your own words. HR Admin matches it with the available data and decides."
+  },
+  "permintaan": {
+    "judulSaya": "My Requests",
+    "penjelasanSaya": "Request new data access, an extension, a scope change, or revocation from the HR Admin.",
+    "ajukan": "Submit a request",
+    "kosong": "Your division has not submitted any requests.",
+    "kriteria": "Employee criteria",
+    "tujuan": "Purpose of use",
+    "alasanTolak": "Rejection reason",
+    "disetujuiInfo": "Approved. The data can be downloaded from Available Datasets.",
+    "batalkan": "Cancel request",
+    "terkirim": "Request #{{nomor}} sent to the HR Admin.",
+    "formJudul": "Submit a data request",
+    "kirim": "Send request",
+    "jenisLabel": "Request type",
+    "jenis": {
+      "akses_baru": "New access",
+      "perpanjangan": "Extension",
+      "perubahan_cakupan": "Scope change",
+      "pencabutan": "Revocation"
+    },
+    "jenisInfo": {
+      "akses_baru": "Data your division does not have access to yet. Describe what you need in your own words.",
+      "perpanjangan": "Access that ended before it was used. Re-granted for 7 days for the same dataset.",
+      "perubahan_cakupan": "Add/remove data or change the employee criteria of an existing access.",
+      "pencabutan": "Access your division no longer needs."
+    },
+    "kebutuhan": "Need",
+    "kebutuhanContoh": "E.g. LHKPN data",
+    "datasetTerbaru": "Latest published dataset",
+    "pilihDistribusi": "Access to extend",
+    "pilihAkses": "Division access",
+    "jumlahKolom": "{{jumlah}} columns",
+    "alasan": "Reason",
+    "status": {
+      "menunggu": "Pending",
+      "disetujui": "Approved",
+      "ditolak": "Rejected",
+      "dibatalkan": "Cancelled"
+    },
+    "judulKotak": "Request Inbox",
+    "penjelasanKotak": "All access, extension, scope change, and revocation requests from division PICs.",
+    "saringStatus": "Filter by status",
+    "semua": "All",
+    "kotakKosong": "No requests.",
+    "nomor": "No.",
+    "statusLabel": "Status",
+    "diajukan": "Submitted",
+    "kembali": "Back to Request Inbox",
+    "judulDetail": "Request #{{nomor}} — {{jenis}}",
+    "distribusiAsal": "Access to extend",
+    "kolomDiminta": "Requested columns",
+    "diputuskan": "Decided by {{nama}}, {{waktu}}",
+    "keputusanJudul": "HR Admin decision",
+    "jumlahBaris": "{{jumlah}} of {{total}} employees in {{dataset}} meet the conditions.",
+    "tolak": "Reject",
+    "setujui": "Approve",
+    "tolakJudul": "Reject request",
+    "tolakPesan": "The PIC will be notified with the rejection reason.",
+    "setujuiJudul": "Approve request",
+    "setujuiPesan": {
+      "akses_baru": "{{divisi}} will receive access with the columns & row conditions above. Every download still requires the confidentiality statement.",
+      "perpanjangan": "{{divisi}} will receive another 7 days of access to the same dataset with the original package & conditions.",
+      "perubahan_cakupan": "The column package & row conditions of {{divisi}}'s access will be replaced, effective from the next download.",
+      "pencabutan": "{{divisi}}'s access will be revoked together with any download rights still valid."
+    },
+    "berhasilSetujui": "Request #{{nomor}} approved.",
+    "dataDiminta": "Data needed",
+    "dataLabel": "Data needed",
+    "dataBantuan": "Use your own words, one per entry or separated by commas, e.g. “name”, “date of birth”, “office email”.",
+    "dataContoh": "Type and press Enter",
+    "kriteriaLabel": "Employee criteria (optional)",
+    "kriteriaBantuan": "Which employees are needed, e.g. “top managers”, “procurement functional staff”. Criteria are combined with OR. Leave empty for all employees.",
+    "kriteriaContoh": "Type a criterion and press Enter",
+    "dicocokkanAdmin": "HR Admin matches what you wrote with the available data, then decides which columns and employees are shared.",
+    "saranJudul": "Automatic matching suggestions",
+    "saranPenjelasan": "The PIC's words are matched with column names, the term dictionary and data values (tolerant of typos & abbreviations). Suggestions only — review before approving.",
+    "kolomTakDitemukan": "No similar column. Search manually in the column list below.",
+    "syaratTakDitemukan": "No match found in the data. Build the condition manually.",
+    "kataTakTerpetakan": "Words not found: {{kata}}. Not added automatically — add it manually if appropriate.",
+    "syaratSudahDiisi": "Fully matched criteria have been added to the row conditions editor below."
+  },
+  "samarkan": {
+    "judul": "Masked columns",
+    "penjelasan": "The value format stays visible but the middle is replaced with asterisks, e.g. 32************01.",
+    "label": "Mask {{nama}}"
+  },
+  "kamus": {
+    "judul": "Term Dictionary",
+    "penjelasan": "PICs' everyday terms and what they mean in the data: word synonyms (“mgr” → manager), column terms (“date of birth” → Birth date), or values (“executives” → Level = TOP MANAGEMENT). Used by automatic request matching.",
+    "jenis": "Type",
+    "sinonim": "Synonym",
+    "pemetaan": "Value term",
+    "frasa": "Phrase",
+    "frasaContoh": "E.g. asman",
+    "ganti": "Read as",
+    "gantiContoh": "E.g. asisten manajer",
+    "nilai": "Value",
+    "tambah": "Add",
+    "cari": "Search phrases",
+    "kosong": "The dictionary is empty.",
+    "artinya": "Meaning",
+    "sumber": "Source",
+    "aksi": "Action",
+    "sumberNilai": {
+      "manual": "Manual",
+      "koreksi": "Admin correction",
+      "awal": "Built-in"
+    },
+    "hapus": "Remove {{frasa}}",
+    "istilahKolom": "Column term",
+    "kolomArti": "column {{kolom}}"
+  },
+  "anomali": {
+    "judul": "Unusual Downloads & Integrity",
+    "penjelasan": "Flagged downloads need review. Flags never block a download.",
+    "rantaiUtuh": "The audit log hash chain is intact ({{jumlah}} rows verified).",
+    "rantaiRusak": "The audit log hash chain is BROKEN at {{jumlah}} points. Report this to the server admin immediately.",
+    "saring": "Flag type",
+    "kosong": "No flagged downloads.",
+    "waktu": "Time",
+    "pengguna": "User",
+    "dataset": "Dataset",
+    "penanda": "Flags",
+    "jenis": {
+      "setelah_reset_password": "Right after a password reset",
+      "tujuan_berulang": "Purpose copied verbatim",
+      "lonjakan_unduhan": "Download spike",
+      "luar_jam_kerja": "Outside working hours"
+    }
+  },
+  "kualitas": {
+    "judul": "Data quality check",
+    "dibandingkan": "Compared with {{judul}} ({{periode}}).",
+    "tanpaPembanding": "No previously published dataset to compare with.",
+    "bersih": "No findings.",
+    "sudahDikonfirmasi": "Findings confirmed by {{nama}}, {{waktu}}: “{{alasan}}”",
+    "perluKonfirmasi": "There are critical findings. Review and confirm them before publishing.",
+    "konfirmasi": "Confirm findings",
+    "pemisahanTugas": "Separation of duties is on: confirmation & publishing must be done by an HR Admin other than the uploader.",
+    "konfirmasiJudul": "Confirm quality findings",
+    "konfirmasiPesan": "Explain why the dataset can still be published. The reason is recorded in the audit log.",
+    "dimusnahkan": "This dataset's rows were destroyed under the retention policy ({{waktu}}). Metadata & download evidence are kept.",
+    "tingkat": {
+      "kritis": "Critical",
+      "peringatan": "Warning",
+      "info": "Info"
+    },
+    "pola": {
+      "nik_npwp": "national ID/tax ID",
+      "npwp": "tax ID",
+      "telepon": "mobile number",
+      "email": "email"
+    },
+    "temuan": {
+      "JUMLAH_BARIS_BERUBAH": "Row count changed {{persen}}% ({{sebelum}} → {{sesudah}}) compared with the previous file of the same kind.",
+      "NIP_HILANG": "{{jumlahTeks}} employee IDs from the previous period are missing ({{persen}}%).",
+      "NIP_BARU": "{{jumlahTeks}} new employee IDs compared with the previous period.",
+      "KETERISIAN_TURUN": "Column {{kolom}} fill rate dropped from {{sebelum}}% to {{sesudah}}%.",
+      "POLA_SENSITIF": "Column {{kolom}} ({{klasifikasi}} classification) contains {{pola}} patterns in {{persen}}% of its values. Consider High classification."
+    }
+  },
+  "dampak": {
+    "ditambah": "Columns added: {{kolom}}",
+    "dihapus": "Columns removed: {{kolom}}",
+    "sensitif": "{{jumlah}} High-classification columns added.",
+    "samaranDibuka": "Masking removed for: {{kolom}}",
+    "baris": "Row count: {{sebelum}} → {{sesudah}}",
+    "terdampak": "Applies to {{distribusi}} active accesses for {{pic}} PICs."
+  },
+  "bantuan": {
+    "tanya": {
+      "pic_divisi": [
+        {
+          "tanya": "Why is there no Download button?",
+          "jawab": "The 7-day download period has ended, or this month's data has not been published yet. You will be notified when new data is ready."
+        },
+        {
+          "tanya": "Why are some numbers hidden with asterisks (****)?",
+          "jawab": "That column is masked to protect personal data. If you truly need the full value, submit a data request with your reason."
+        },
+        {
+          "tanya": "Do I have to write a purpose every time?",
+          "jawab": "Yes. The purpose and agreement are recorded for every download, including repeats, as proof the data is used appropriately."
+        },
+        {
+          "tanya": "I need a column that is not in the file. What now?",
+          "jawab": "Open My Requests and submit a request. Describe what you need in plain words, e.g. \"top managers for the wealth report\"."
+        }
+      ],
+      "admin_hr": [
+        {
+          "tanya": "What if I uploaded the wrong file?",
+          "jawab": "Open that data and choose Withdraw. Divisions can no longer download it, and you can upload the correct file for the same month."
+        },
+        {
+          "tanya": "What is the difference between \"Automatic every month\" and \"One time\"?",
+          "jawab": "Automatic: the division receives every new monthly file. One time: only one specific month, suited to special needs."
+        },
+        {
+          "tanya": "Are PRISM's suggestions on requests always right?",
+          "jawab": "Not always. They are made by matching words with the data. Check how many employees are included before approving; you can change the criteria."
+        }
+      ],
+      "pimpinan": [
+        {
+          "tanya": "Does an unusual download mean a violation?",
+          "jawab": "Not necessarily. It flags a pattern worth checking, such as a late-night download. Read the purpose the user wrote before concluding anything."
+        },
+        {
+          "tanya": "Can the activity trail be changed?",
+          "jawab": "No. It can only be appended to, never edited or deleted, and its integrity is checked automatically."
+        }
+      ]
+    },
+    "judul": "Help",
+    "penjelasan": "A short guide to using PRISM and the meaning of common terms.",
+    "caraPakai": "How to use PRISM as {{peran}}",
+    "istilahJudul": "Glossary",
+    "istilahCari": "Search terms…",
+    "istilahKosong": "No matching term.",
+    "tanyaJudul": "Frequently asked questions",
+    "kontakJudul": "Still need help?",
+    "kontakIsi": "Contact HR Admin at head office. Mention your name, division and the page you are on.",
+    "tampilkanPanduan": "Show the guide on the Dashboard again",
+    "panduanDitampilkan": "The guide will appear on the Dashboard again."
+  },
+  "istilah": {
+    "apaItu": "What is {{istilah}}?",
+    "dataPegawai": {
+      "judul": "Monthly Excel data",
+      "arti": "One Excel file for one month: all-employee data exported from SAP, LHKPN, or other data. HR Admin uploads it and shares it with divisions according to their rights."
+    },
+    "otomatis": {
+      "judul": "Automatic every month",
+      "arti": "The division receives new data every month without being set up again. Each delivery can be downloaded for 7 days."
+    },
+    "sekali": {
+      "judul": "One time",
+      "arti": "The division only receives data for one specific month, e.g. for a special need. Downloadable for 7 days."
+    },
+    "kolom": {
+      "judul": "Data column",
+      "arti": "One kind of employee detail, e.g. employee ID, name, position or phone number. A division only receives the columns it truly needs."
+    },
+    "batasan": {
+      "judul": "Limit employees",
+      "arti": "When set, the division only receives employees who match, e.g. only Top Management. When empty, all employees are included."
+    },
+    "samarkan": {
+      "judul": "Masked",
+      "arti": "Part of the value is hidden with asterisks, e.g. 08********38, so personal data cannot be read in full but can still be matched."
+    },
+    "pernyataan": {
+      "judul": "Confidentiality statement",
+      "arti": "A written promise to protect the data, required every time you download. Your agreement is recorded with the time and purpose."
+    },
+    "masaBerlaku": {
+      "judul": "Download period",
+      "arti": "Data can be downloaded for 7 days after it is shared. After that the download button disappears until next month's data is published."
+    },
+    "klasifikasi": {
+      "judul": "Sensitivity level",
+      "arti": "Low, Medium or High. The higher it is, the more personal the content (e.g. ID number, bank account) and the more carefully it should be shared."
+    },
+    "terbit": {
+      "judul": "Published",
+      "arti": "The data has been checked and shared with eligible divisions. Before that, divisions cannot see it."
+    },
+    "jejak": {
+      "judul": "Activity trail",
+      "arti": "An automatic record of who did what and when (sign-in, upload, download, access changes). Nobody can edit or delete it."
+    },
+    "takBiasa": {
+      "judul": "Unusual download",
+      "arti": "A download whose pattern is worth checking, e.g. late at night, many times within an hour, or with a copied purpose. It is still valid; this is only a flag."
+    },
+    "permintaan": {
+      "judul": "Data request",
+      "arti": "How a PIC asks for data beyond what they normally receive. HR Admin approves or rejects, and PRISM helps translate the request into the right criteria."
+    },
+    "pic": {
+      "judul": "Division PIC",
+      "arti": "The person appointed by a division to receive and download employee data on its behalf."
+    },
+    "saranMirip": {
+      "judul": "Similarity suggestion",
+      "arti": "When uploading, PRISM flags new column headers or sheet names that resemble existing ones (e.g. “Tgl Lahir” ~ “Tanggal Lahir”). Only a suggestion; the Admin decides."
+    },
+    "jenisData": {
+      "judul": "Data type (sheet)",
+      "arti": "One sheet in an Excel file, such as Employee Data, Training History, or LHKPN. Each data type has its own columns and is recognised by its sheet name. A file does not have to contain Employee Data."
+    }
+  },
+  "toast": {
+    "aksesDisimpan": "Division access saved",
+    "permintaanDisetujui": "Request approved",
+    "permintaanDitolak": "Request rejected",
+    "permintaanTerkirim": "Request sent",
+    "permintaanTerkirimIsi": "HR Admin will review it. You will be notified of the decision.",
+    "datasetTerbit": "Data published",
+    "datasetTerbitIsi": "Eligible divisions can now download it.",
+    "gagal": "Not completed"
+  },
+  "tema": {
+    "label": "Display theme",
+    "terang": "Light",
+    "gelap": "Dark",
+    "sistem": "Match device"
+  }
+}

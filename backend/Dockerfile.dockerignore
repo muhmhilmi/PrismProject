@@ -1,0 +1,28 @@
+# Konteks build = root repo; hanya backend/ & deploy/php ikut. Jangan pernah ikutkan .env,
+# data pegawai, atau file uji (PRD 27.1).
+*
+!backend/
+!deploy/php/
+
+backend/vendor
+backend/node_modules
+backend/.env
+backend/.env.*
+!backend/.env.example
+backend/storage/app/*
+backend/storage/framework/cache/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/storage/logs/*
+backend/bootstrap/cache/*.php
+backend/public/build
+backend/public/hot
+backend/tests
+backend/.claude
+backend/.kiro
+backend/.mcp.json
+backend/.phpunit.cache
+backend/phpunit.xml
+**/*.xlsx
+**/*.xls
+**/*.csv

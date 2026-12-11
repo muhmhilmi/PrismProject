@@ -1,0 +1,21 @@
+{
+    frankenphp {
+        # Batasi jumlah thread PHP: bawaannya 2× jumlah CPU host, terlalu boros untuk paket Railway kecil.
+        num_threads {$PRISM_WEB_THREADS:4}
+    }
+    auto_https off
+}
+
+:{$PORT:8080} {
+    root * /app/public
+    encode zstd gzip
+
+    php_server
+
+    header {
+        -Server
+        X-Content-Type-Options "nosniff"
+        X-Frame-Options "DENY"
+        Referrer-Policy "strict-origin-when-cross-origin"
+    }
+}

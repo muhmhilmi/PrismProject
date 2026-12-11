@@ -1,0 +1,1679 @@
+{
+  "bahasa": {
+    "label": "Bahasa",
+    "id": "Indonesia",
+    "en": "English"
+  },
+  "umum": {
+    "memuat": "Memuat...",
+    "belumAdaData": "Belum ada data",
+    "kembaliKeBeranda": "Kembali ke beranda",
+    "tutup": "Tutup",
+    "batal": "Batal",
+    "menyimpan": "Menyimpan...",
+    "memproses": "Memproses...",
+    "mohonTunggu": "Mohon tunggu...",
+    "aktif": "Aktif",
+    "nonaktif": "Nonaktif",
+    "simpan": "Simpan"
+  },
+  "peran": {
+    "admin_hr": "Admin HR",
+    "pic_divisi": "PIC Divisi",
+    "pimpinan": "Pimpinan"
+  },
+  "menu": {
+    "masterDivisi": "Master Divisi",
+    "gantiPassword": "Ganti Password",
+    "logout": "Logout",
+    "label": "Menu utama",
+    "dataset": "Data Excel",
+    "dataSaya": "Data Siap Unduh",
+    "riwayatUnduhan": "Riwayat Unduhan",
+    "auditLog": "Jejak Aktivitas",
+    "rekap": "Rekap",
+    "dashboard": "Dashboard",
+    "aksesDivisi": "Akses Divisi",
+    "distribusi": "Pembagian Data",
+    "riwayatAktivitas": "Riwayat Aktivitas",
+    "pernyataanKerahasiaan": "Pernyataan Kerahasiaan",
+    "pengaturan": "Pengaturan",
+    "akun": "Menu akun",
+    "manajemenUser": "Manajemen User",
+    "templatePernyataan": "Template Pernyataan",
+    "unduhan": "Unduhan",
+    "riwayatUnduhanSaya": "Riwayat Unduhan Saya",
+    "daftarAkses": "Daftar Akses",
+    "permintaan": "Permintaan Data",
+    "kotakPermintaan": "Kotak Permintaan",
+    "kamus": "Kamus Istilah",
+    "anomali": "Unduhan Tak Biasa",
+    "katalog": "Hak Data Saya",
+    "permintaanSaya": "Permintaan Saya",
+    "bantuan": "Bantuan"
+  },
+  "klasifikasi": {
+    "umum": "Rendah",
+    "pribadi": "Sedang",
+    "sensitif": "Tinggi"
+  },
+  "tipeData": {
+    "teks": "Teks",
+    "tanggal": "Tanggal",
+    "angka": "Angka"
+  },
+  "sumberAlias": {
+    "seed": "data awal",
+    "manual": "ditambahkan Admin",
+    "rename": "nama lama",
+    "unggahan": "dari unggahan",
+    "sistem": "bawaan sistem"
+  },
+  "kolom": {
+    "judul": "Master Kolom",
+    "ringkasan": "{{total}} kolom, {{aktif}} aktif",
+    "tombolTambah": "Tambah Kolom",
+    "cariPlaceholder": "Cari nama kolom, kode, atau nama header lama...",
+    "cariLabel": "Cari kolom",
+    "filter": {
+      "klasifikasiLabel": "Filter klasifikasi",
+      "semuaKlasifikasi": "Semua klasifikasi",
+      "statusLabel": "Filter status",
+      "semuaStatus": "Semua status",
+      "perluDitinjau": "Perlu ditinjau saja",
+      "lembarLabel": "Saring jenis data",
+      "semuaLembar": "Semua jenis data"
+    },
+    "memuat": "Memuat kolom...",
+    "kosong": "Tidak ada kolom yang cocok.",
+    "gagalDimuat": "Data gagal dimuat.",
+    "kolom": {
+      "urutan": "#",
+      "nama": "Nama Kolom",
+      "klasifikasi": "Klasifikasi",
+      "tipe": "Tipe",
+      "alias": "Nama Lain (Alias)",
+      "paket": "Jumlah Paket",
+      "status": "Status",
+      "aksi": "Aksi"
+    },
+    "belumDitinjau": "Belum ditinjau",
+    "kolomKunci": "Kolom kunci pegawai",
+    "aliasLainnya": "+{{jumlah}} lainnya",
+    "aksi": {
+      "ubah": "Ubah",
+      "alias": "Alias",
+      "nonaktifkan": "Nonaktifkan",
+      "aktifkan": "Aktifkan",
+      "kunciTidakBisaNonaktif": "Kolom kunci pegawai (NIP) tidak dapat dinonaktifkan."
+    },
+    "form": {
+      "judulTambah": "Tambah Kolom",
+      "judulUbah": "Ubah Kolom",
+      "kode": "Kode kolom: {{kode}} (tetap, tidak dapat diubah)",
+      "nama": "Nama kolom (sesuai header di file Excel)",
+      "infoRename": "Nama lama \"{{nama}}\" akan disimpan sebagai alias, sehingga file yang masih memakai nama lama tetap dikenali.",
+      "klasifikasi": "Klasifikasi",
+      "tipeData": "Tipe data",
+      "urutan": "Urutan",
+      "urutanOtomatis": "Otomatis paling akhir",
+      "keterangan": "Keterangan",
+      "simpan": "Simpan",
+      "kategori": "Kategori",
+      "dapatDifilter": "Dapat dipakai sebagai syarat baris & ringkasan",
+      "dapatDifilterInfo": "Hanya untuk kolom kategori (jenjang, unit, posisi). Nilai unik kolom ini dapat dilihat PIC yang memiliki kolomnya."
+    },
+    "alias": {
+      "judul": "Alias: {{nama}}",
+      "penjelasan": "Header di file Excel yang namanya ada di daftar ini otomatis dikenali sebagai kolom ini, walau beda huruf besar/kecil atau spasi.",
+      "namaResmi": "nama resmi",
+      "tidakBisaHapus": "Nama resmi kolom tidak dapat dihapus dari daftar alias.",
+      "hapus": "Hapus",
+      "label": "Alias baru",
+      "placeholder": "Nama header lain, mis. Tgl Lahir",
+      "tambah": "Tambah"
+    },
+    "konfirmasi": {
+      "judulNonaktif": "Nonaktifkan Kolom",
+      "pesanNonaktif": "Nonaktifkan kolom \"{{nama}}\"? Kolom ini tidak akan diimpor dari file berikutnya dan tidak ikut diunduh divisi mana pun.",
+      "judulAktif": "Aktifkan Kolom",
+      "pesanAktif": "Aktifkan kembali kolom \"{{nama}}\"?"
+    },
+    "berhasil": {
+      "ditambahkan": "Kolom berhasil ditambahkan.",
+      "diperbarui": "Kolom berhasil diperbarui.",
+      "dinonaktifkan": "Kolom \"{{nama}}\" berhasil dinonaktifkan.",
+      "diaktifkan": "Kolom \"{{nama}}\" berhasil diaktifkan."
+    },
+    "kembali": "Kembali ke Dataset",
+    "jumlahHasil": "{{jumlah}} kolom",
+    "daftar": "Daftar kolom"
+  },
+  "gantiPassword": {
+    "judul": "Ganti Password",
+    "wajib": "Anda wajib mengganti password sebelum memakai PRISM. Gunakan password sementara yang diberikan Admin HR sebagai password lama.",
+    "passwordLama": "Password lama",
+    "passwordBaru": "Password baru",
+    "konfirmasi": "Ulangi password baru",
+    "aturan": "Minimal 12 karakter, berisi huruf dan angka, dan berbeda dari password lama.",
+    "konfirmasiBeda": "Konfirmasi password baru tidak sama.",
+    "simpan": "Simpan Password",
+    "berhasil": "Password berhasil diganti."
+  },
+  "status": {
+    "aktif": "Aktif",
+    "nonaktif": "Nonaktif",
+    "draft": "Draft",
+    "siap": "Siap terbit",
+    "terbit": "Sudah terbit",
+    "dibatalkan": "Dibatalkan",
+    "ditarik": "Ditarik",
+    "dicabut": "Dicabut",
+    "selesai": "Selesai",
+    "kedaluwarsa": "Masa unduh habis"
+  },
+  "pagination": {
+    "label": "Navigasi halaman",
+    "info": "{{dari}}–{{sampai}} dari {{total}}",
+    "sebelumnya": "Sebelumnya",
+    "berikutnya": "Berikutnya"
+  },
+  "pengguna": {
+    "judul": "Manajemen User",
+    "ringkasan": "{{total}} akun cocok dengan filter",
+    "tombolTambah": "Tambah Pengguna",
+    "cariPlaceholder": "Cari nama atau email...",
+    "cariLabel": "Cari pengguna",
+    "tombolCari": "Cari",
+    "filter": {
+      "peranLabel": "Filter peran",
+      "semuaPeran": "Semua peran",
+      "divisiLabel": "Filter divisi",
+      "semuaDivisi": "Semua divisi",
+      "statusLabel": "Filter status",
+      "semuaStatus": "Semua status"
+    },
+    "memuat": "Memuat pengguna...",
+    "kosong": "Belum ada pengguna yang cocok.",
+    "gagalDimuat": "Data gagal dimuat.",
+    "kolom": {
+      "nama": "Nama",
+      "peran": "Peran",
+      "divisi": "Divisi",
+      "status": "Status",
+      "loginTerakhir": "Login Terakhir",
+      "aksi": "Aksi"
+    },
+    "andaSendiri": "(Anda)",
+    "wajibGanti": "Wajib ganti password",
+    "belumPernahLogin": "Belum pernah",
+    "aksi": {
+      "ubah": "Ubah",
+      "reset": "Reset Password",
+      "nonaktifkan": "Nonaktifkan",
+      "aktifkan": "Aktifkan"
+    },
+    "form": {
+      "judulTambah": "Tambah Pengguna",
+      "judulUbah": "Ubah Pengguna",
+      "nama": "Nama lengkap",
+      "email": "Email",
+      "peran": "Peran",
+      "pilihPeran": "Pilih peran",
+      "peranSendiri": "Anda tidak dapat mengubah peran akun sendiri.",
+      "divisi": "Divisi",
+      "pilihDivisi": "Pilih divisi",
+      "password": "Password awal",
+      "konfirmasi": "Ulangi password awal",
+      "aturanPassword": "Minimal 12 karakter, berisi huruf dan angka. Pengguna wajib menggantinya saat login pertama.",
+      "simpan": "Simpan"
+    },
+    "reset": {
+      "judul": "Reset Password",
+      "penjelasan": "Ketik password sementara untuk {{nama}}. Semua sesi login {{nama}} akan diakhiri, dan password wajib diganti saat login berikutnya.",
+      "password": "Password sementara",
+      "konfirmasi": "Ulangi password sementara",
+      "aturan": "Minimal 12 karakter, berisi huruf dan angka. Sampaikan password ini langsung kepada pengguna.",
+      "tombol": "Reset Password"
+    },
+    "konfirmasi": {
+      "judulNonaktif": "Nonaktifkan Akun",
+      "pesanNonaktif": "Nonaktifkan akun {{nama}}? Akun ini langsung keluar dari semua perangkat dan tidak dapat login.",
+      "judulAktif": "Aktifkan Akun",
+      "pesanAktif": "Aktifkan kembali akun {{nama}}?"
+    },
+    "berhasil": {
+      "ditambahkan": "Pengguna berhasil ditambahkan. Password wajib diganti saat login pertama.",
+      "diperbarui": "Data pengguna berhasil diperbarui.",
+      "dinonaktifkan": "Akun {{nama}} berhasil dinonaktifkan.",
+      "diaktifkan": "Akun {{nama}} berhasil diaktifkan.",
+      "direset": "Password {{nama}} berhasil di-reset."
+    }
+  },
+  "error": {
+    "tidakBerwenang": "Anda tidak berwenang membuka halaman ini.",
+    "tidakDitemukan": "Halaman tidak ditemukan.",
+    "jaringan": "Tidak dapat terhubung ke server.",
+    "fileTerlaluBesar": "Ukuran file melebihi batas 100 MB.",
+    "sesiBerakhir": "Sesi berakhir. Silakan muat ulang halaman lalu coba lagi.",
+    "terlaluBanyak": "Terlalu banyak permintaan. Coba lagi sebentar lagi.",
+    "server": "Terjadi kesalahan pada server. Silakan coba lagi atau hubungi Admin HR.",
+    "ditolakKode": "Permintaan ditolak server (kode {{code}}).",
+    "ditolakStatus": "Permintaan ditolak server (status {{status}}). Silakan coba lagi atau hubungi Admin HR.",
+    "kode": "Kode: {{code}}",
+    "server500": "Terjadi kesalahan saat menampilkan halaman ini. Muat ulang halaman atau kembali ke beranda."
+  },
+  "login": {
+    "judul": "Selamat Datang",
+    "email": "Email",
+    "password": "Password",
+    "masuk": "Masuk ke PRISM",
+    "terlaluBanyak": "Terlalu banyak percobaan login. Coba lagi dalam 1 menit.",
+    "lupaPassword": "Lupa password? Hubungi Admin HR untuk reset.",
+    "label": "Login internal",
+    "petunjuk": "Masuk dengan email yang didaftarkan Admin HR untuk akun PRISM Anda.",
+    "contohEmail": "nama@pln.co.id",
+    "info": "Setiap login dan aktivitas di PRISM, termasuk alamat IP, tercatat otomatis. Data pegawai bersifat rahasia dan hanya boleh dipakai sesuai kewenangan.",
+    "bantuan": "Bantuan akses",
+    "tampilkanPassword": "Tampilkan password",
+    "capsLock": "Caps Lock sedang aktif — huruf besar dan kecil dibedakan."
+  },
+  "divisi": {
+    "judul": "Master Divisi",
+    "ringkasan": "{{total}} divisi terdaftar, {{aktif}} aktif",
+    "formTambah": "Tambah Divisi",
+    "formUbah": "Ubah Divisi",
+    "kodeOpsional": "Kode (opsional)",
+    "namaDivisi": "Nama Divisi",
+    "tombolTambah": "Tambah Divisi",
+    "tombolSimpan": "Simpan",
+    "catatanRiwayat": "Perubahan nama akan tercatat di riwayat divisi.",
+    "cariPlaceholder": "Cari nama atau kode divisi...",
+    "cariLabel": "Cari divisi",
+    "filterStatus": "Filter status",
+    "semuaStatus": "Semua status",
+    "memuat": "Memuat divisi...",
+    "gagalDimuat": "Data gagal dimuat.",
+    "tidakAdaYangCocok": "Tidak ada divisi yang cocok.",
+    "kolom": {
+      "no": "#",
+      "kode": "Kode",
+      "nama": "Nama Divisi",
+      "status": "Status",
+      "aksi": "Aksi"
+    },
+    "aksiRiwayat": "Riwayat",
+    "aksiUbah": "Ubah",
+    "aksiNonaktifkan": "Nonaktifkan",
+    "aksiAktifkan": "Aktifkan",
+    "konfirmasiNonaktifkan": "Yakin ingin menonaktifkan {{nama}}?",
+    "konfirmasiAktifkan": "Yakin ingin mengaktifkan {{nama}}?",
+    "berhasilDitambahkan": "Divisi berhasil ditambahkan.",
+    "berhasilDiperbarui": "Divisi berhasil diperbarui.",
+    "berhasilDinonaktifkan": "Divisi berhasil dinonaktifkan.",
+    "berhasilDiaktifkan": "Divisi berhasil diaktifkan.",
+    "riwayat": {
+      "judul": "Riwayat Nama Divisi",
+      "memuat": "Memuat riwayat...",
+      "kosong": "Belum ada perubahan nama.",
+      "berlakuMulai": "Berlaku Mulai",
+      "namaLama": "Nama Lama",
+      "namaBaru": "Nama Baru",
+      "diubahOleh": "Diubah Oleh"
+    },
+    "jumlahHasil": "{{jumlah}} divisi",
+    "daftar": "Daftar divisi"
+  },
+  "checklist": {
+    "cari": "Cari",
+    "terpilih": "{{terpilih}} dari {{total}} dipilih",
+    "pilihSemua": "Pilih semua yang tampil ({{jumlah}})",
+    "hapusSemua": "Batalkan pilihan yang tampil",
+    "tidakAda": "Tidak ada yang cocok.",
+    "judulGrup": "{{label}} ({{terpilih}}/{{total}} dipilih)"
+  },
+  "dataset": {
+    "judul": "Data Excel",
+    "penjelasan": "File Excel bulanan — data pegawai, LHKPN, atau data lain — yang dibagikan ke divisi sesuai haknya.",
+    "tombolUnggah": "Unggah Data",
+    "memuat": "Memuat dataset...",
+    "kosong": "Belum ada dataset",
+    "gagalDimuat": "Data gagal dimuat.",
+    "tidakAdaYangCocok": "Tidak ada dataset yang cocok dengan filter.",
+    "kolom": {
+      "judul": "Judul",
+      "periode": "Periode",
+      "status": "Status",
+      "baris": "Jumlah Baris",
+      "diunggah": "Diunggah Oleh",
+      "diterbitkan": "Diterbitkan",
+      "aksi": "Aksi",
+      "distribusi": "Distribusi Aktif"
+    },
+    "filter": {
+      "status": "Filter status",
+      "semuaStatus": "Semua status",
+      "dari": "Dari",
+      "sampai": "Sampai",
+      "periodeDari": "Periode dari",
+      "periodeSampai": "Periode sampai"
+    },
+    "aksi": {
+      "lihat": "Lihat",
+      "lanjutkan": "Lanjutkan"
+    },
+    "tombolKelolaKolom": "Kelola Kolom",
+    "tombolJenisData": "Kelola Jenis Data",
+    "jenisData": "Jenis data di file ini"
+  },
+  "unggah": {
+    "judul": "Unggah File Excel",
+    "judulOtomatis": "Data {{periode}}",
+    "periode": "Periode",
+    "judulDataset": "Judul dataset",
+    "file": "pilih file",
+    "mengunggah": "Mengunggah file... {{persen}}%",
+    "membacaHeader": "Membaca judul kolom setiap sheet...",
+    "bukanXlsx": "File harus berformat Excel .xlsx (bukan .xls, .csv, atau .xlsm).",
+    "tarik": "Tarik file .xlsx ke sini atau",
+    "hapusFile": "Hapus berkas {{nama}}",
+    "maks": "Maks 100 MB, boleh berisi banyak sheet",
+    "ubahJudul": "Ubah judul",
+    "ketentuan": {
+      "judul": "Ketentuan file",
+      "header": "Baris 1 setiap sheet berisi judul kolom, tanpa sel gabungan.",
+      "nip": "Setiap sheet sebaiknya punya kolom NIP agar datanya bisa dibatasi per pegawai. Sheet Data Pegawai wajib punya NIP berformat teks.",
+      "format": "Format .xlsx, maks 100 MB, 100 sheet; tiap sheet maks 20.000 baris dan 300 kolom.",
+      "sheet": "Setiap sheet disimpan sebagai jenis data tersendiri dan dikenali dari nama sheet-nya."
+    }
+  },
+  "pemetaan": {
+    "judul": "Pemetaan Kolom",
+    "kolomKe": "kolom ke-{{posisi}}",
+    "aksi": {
+      "kolom_baru": "Jadikan kolom baru",
+      "alias": "Alias dari kolom yang ada",
+      "abaikan": "Abaikan (tidak diimpor)"
+    },
+    "namaResmi": "Nama resmi kolom",
+    "klasifikasi": "Klasifikasi",
+    "tipeData": "Tipe data",
+    "kolomLama": "Kolom yang ada",
+    "pilihKolom": "Pilih kolom",
+    "hilang": "{{jumlah}} kolom Master Kolom tidak ada di file ini: {{kolom}}",
+    "status": {
+      "dikenal": "Dikenal",
+      "nonaktif": "Nonaktif, tidak diimpor",
+      "kolom_baru": "Dijadikan kolom baru",
+      "alias": "Alias dari kolom yang ada",
+      "abaikan": "Diabaikan",
+      "baru": "Belum diputuskan"
+    },
+    "mengimpor": "Mengimpor data... proses bisa sampai 1 menit, jangan tutup halaman ini.",
+    "tabel": {
+      "kolomExcel": "Kolom Excel",
+      "dipetakanKe": "Dipetakan ke"
+    },
+    "kategori": "Kategori",
+    "tindakan": "Tindakan",
+    "pilihTindakan": "Pilih tindakan",
+    "siap": "Siap",
+    "belum": "Belum",
+    "dikenali": "{{dikenal}} dari {{total}} kolom dikenali",
+    "perluTinjauan": "{{jumlah}} perlu ditinjau",
+    "lihatDikenali": "{{jumlah}} kolom lainnya",
+    "kebijakan": "Kolom Tinggi hanya terunduh jika ada di paket divisi, wajib pernyataan, dan tercatat di audit.",
+    "saranKlasifikasi": "Saran dari nama header: {{klasifikasi}}",
+    "saranMirip": "Mirip kolom “{{nama}}” ({{skor}}%). Bisa jadi kolom yang sama dengan judul berbeda.",
+    "samakan": "Samakan",
+    "samakanDengan": "Samakan “{{header}}” dengan kolom “{{nama}}”"
+  },
+  "banyakSheet": {
+    "judul": "File ini berisi {{count}} sheet",
+    "ringkas": "{{count}} sheet perlu keputusan Anda. Sheet lain sudah dikenali dan siap diimpor.",
+    "semuaDikenal": "Semua sheet sudah dikenali. Periksa sebentar, lalu impor.",
+    "daftar": "Daftar sheet",
+    "cari": "Cari sheet…",
+    "posisi": "Sheet ke-{{ke}} · {{kolom}} kolom",
+    "keadaan": {
+      "kosong": "Kosong · dilewati",
+      "nonaktif": "{{nama}} (nonaktif) · dilewati",
+      "lembarBaru": "Jenis data baru: {{nama}}",
+      "alias": "Sama dengan {{nama}}",
+      "dilewati": "Dilewati",
+      "perluKeputusan": "Sheet baru · perlu keputusan",
+      "kolomBaru": "{{nama}} · {{count}} judul kolom baru",
+      "dikenal": "Dikenali"
+    },
+    "baru": {
+      "penjelasan": "PRISM belum mengenal sheet dengan nama ini. Tentukan apa isinya agar bulan depan sheet ini dikenali otomatis.",
+      "judulKolom": "{{count}} judul kolom di sheet ini",
+      "lainnya": "dan {{jumlah}} lainnya",
+      "pertanyaan": "Apa yang dilakukan dengan sheet ini?",
+      "namaJenis": "Nama jenis data",
+      "jenisAda": "Jenis data tujuan",
+      "pilihJenis": "Pilih jenis data",
+      "tanpaNip": "Sheet ini tampaknya tidak punya kolom NIP. Datanya tetap tersimpan, tetapi tidak bisa dibatasi per pegawai, jadi tidak ikut terkirim ke divisi yang aksesnya dibatasi.",
+      "saranMirip": "Nama sheet ini mirip jenis data “{{nama}}” ({{skor}}%). Bisa jadi data yang sama dengan nama sheet berbeda.",
+      "samakan": "Samakan dengan {{nama}}"
+    },
+    "aksi": {
+      "lembar_baru": {
+        "judul": "Jenis data baru",
+        "arti": "Simpan sebagai jenis data tersendiri. Semua kolomnya masuk sebagai kolom baru bertingkat Tinggi sampai Anda meninjaunya."
+      },
+      "alias": {
+        "judul": "Sama dengan jenis data yang sudah ada",
+        "arti": "Pilih ini bila sheet hanya berganti nama, misalnya “Diklat” sama dengan “Riwayat Diklat”."
+      },
+      "abaikan": {
+        "judul": "Lewati sheet ini",
+        "arti": "Isi sheet tidak disimpan. Bulan depan sheet ini akan ditanyakan lagi."
+      }
+    },
+    "dikenal": {
+      "sebagai": "Dikenali sebagai jenis data “{{nama}}”.",
+      "kolomBaru": "{{count}} judul kolom belum dikenal di sheet ini"
+    },
+    "nonaktif": "Jenis data “{{nama}}” sedang dinonaktifkan, jadi sheet ini dilewati. Aktifkan lagi di Kelola Jenis Data bila isinya diperlukan.",
+    "kosong": "Baris pertama sheet ini kosong (tidak ada judul kolom), jadi sheet ini dilewati.",
+    "berikutnya": "Berikutnya: {{nama}}",
+    "tanpaPokok": "File ini tidak berisi “{{nama}}” — tidak apa-apa. Bila akses divisi dibatasi ke sebagian pegawai, pembatasnya memakai “{{nama}}” yang terbit untuk periode yang sama (atau terakhir sebelumnya).",
+    "kebijakan": "Kolom baru selalu bertingkat Tinggi sampai ditinjau, dan hanya terunduh bila ada di paket kolom divisi.",
+    "kemajuan": "{{selesai}} dari {{total}} sheet sudah diputuskan",
+    "impor": "Impor semua sheet",
+    "tidakAdaDiimpor": "Semua sheet dilewati. Pilih minimal satu sheet untuk diimpor."
+  },
+  "jenisData": {
+    "judul": "Kelola Jenis Data",
+    "penjelasan": "Setiap sheet di file Excel bulanan disimpan sebagai jenis data tersendiri. Di sini Anda mengatur nama sheet yang dikenali dan kolom NIP-nya.",
+    "memuat": "Memuat jenis data…",
+    "nama": "Nama jenis data",
+    "gantiNama": "Ganti nama {{nama}}",
+    "pokok": "Data pokok pegawai — syarat pegawai untuk divisi disusun dari kolom-kolom di sini",
+    "jumlahKolom": "{{jumlah}} kolom",
+    "perluDitinjau": "{{jumlah}} kolom belum ditinjau tingkatnya",
+    "namaSheet": "Nama sheet yang dikenali",
+    "namaSheetArti": "Sheet bernama salah satu nama ini otomatis masuk ke jenis data ini.",
+    "tambahAlias": "Tambah nama sheet lain",
+    "tambahAliasContoh": "Mis. Diklat 2026",
+    "hapusAlias": "Hapus nama sheet {{nama}}",
+    "kolomNip": "Kolom NIP",
+    "kolomNipArti": "Dipakai untuk membatasi data ke pegawai yang boleh diterima divisi.",
+    "kolomNipPokok": "Kolom NIP data pokok selalu dipakai sebagai acuan pegawai.",
+    "tanpaNip": "Tanpa kolom NIP",
+    "tanpaNipAkibat": "Tanpa kolom NIP, jenis data ini tidak ikut terkirim ke divisi yang aksesnya dibatasi ke sebagian pegawai.",
+    "berhasil": {
+      "nama": "Nama jenis data disimpan",
+      "alias": "“{{nama}}” sekarang dikenali",
+      "hapusAlias": "“{{nama}}” tidak lagi dikenali",
+      "kunci": "Kolom NIP disimpan",
+      "aktif": "{{nama}} diaktifkan",
+      "nonaktif": "{{nama}} dinonaktifkan"
+    },
+    "konfirmasi": {
+      "nonaktif": "Nonaktifkan {{nama}}?",
+      "aktif": "Aktifkan {{nama}}?",
+      "pesanNonaktif": "Sheet jenis data ini akan dilewati saat impor berikutnya. Data bulan-bulan sebelumnya tidak berubah.",
+      "pesanAktif": "Sheet jenis data ini akan diimpor lagi mulai unggahan berikutnya."
+    },
+    "tambah": "Tambah"
+  },
+  "progresImpor": {
+    "judul": "Sedang mengimpor data",
+    "antre": "Menunggu giliran di antrean…",
+    "sheet": "Sheet {{ke}} dari {{total}}: {{nama}}",
+    "baris": "{{jumlah}} baris sudah diproses",
+    "penjelasan": "File besar diimpor di latar belakang. Anda boleh meninggalkan halaman ini; hasilnya tetap tersimpan.",
+    "gagal": "Impor gagal. Tidak ada data yang tersimpan; perbaiki lalu coba impor lagi.",
+    "selesai": "Impor selesai"
+  },
+  "isiFile": {
+    "judul": "Isi file",
+    "penjelasan": "Setiap sheet disimpan sebagai jenis data tersendiri.",
+    "kolomSheet": "Sheet",
+    "kolomJenis": "Jenis data",
+    "kolomBaris": "Baris",
+    "kolomKolom": "Kolom",
+    "pilihSheet": "Lihat pemetaan kolom sheet",
+    "tidakDiimpor": "Tidak diimpor",
+    "status": {
+      "dikenal": "Dikenali",
+      "lembar_baru": "Jenis data baru",
+      "alias": "Disamakan",
+      "abaikan": "Dilewati",
+      "nonaktif": "Nonaktif",
+      "baru": "Belum diputuskan"
+    }
+  },
+  "ringkasan": {
+    "judul": "Ringkasan Validasi",
+    "danLainnya": "dan {{jumlah}} lainnya",
+    "jumlahBaris": "Baris data",
+    "barisKosong": "Baris kosong dilewati",
+    "nipKosong": "NIP kosong",
+    "nipDuplikat": "Baris NIP duplikat",
+    "tanpaTemuan": "Tidak ada temuan. Data siap diterbitkan.",
+    "nipKosongDi": "NIP kosong di baris: {{baris}}",
+    "nipDuplikatPenjelasan": "{{jumlah}} baris memiliki NIP yang sama dengan baris lain.",
+    "nipDiBaris": "NIP {{nip}} di baris {{baris}}",
+    "tanggalPenjelasan": "Tanggal yang tidak dapat dibaca disimpan apa adanya:",
+    "kolomDiBaris": "{{kolom}}: {{jumlah}} sel (baris {{baris}})",
+    "presisiPenjelasan": "Angka 16 digit atau lebih sudah dibulatkan Excel (mis. No KTP yang disimpan sebagai angka):",
+    "kolomJumlah": "{{kolom}}: {{jumlah}} sel",
+    "catatanVerifikasi": "Catatan Verifikasi"
+  },
+  "detail": {
+    "koneksiTerputus": "Koneksi terputus. Muat ulang halaman untuk melihat status terbaru.",
+    "memuat": "Memuat dataset...",
+    "cobaLagi": "Coba lagi",
+    "kembali": "Kembali ke daftar dataset",
+    "periode": "Periode {{periode}}",
+    "jumlahBaris": "{{jumlah}} baris",
+    "pelaku": {
+      "diunggah": "Diunggah oleh {{nama}} · {{waktu}}",
+      "diimpor": "Diimpor · {{waktu}}",
+      "diterbitkan": "Diterbitkan oleh {{nama}} · {{waktu}}",
+      "ditutup": "Ditutup oleh {{nama}} · {{waktu}}"
+    },
+    "alasan": "Alasan: {{alasan}}",
+    "aksi": {
+      "terbitkan": "Terbitkan",
+      "batalkan": "Batalkan",
+      "tarik": "Tarik",
+      "kembali": "Batalkan Draft"
+    },
+    "pernahDiunggah": "File yang sama persis sudah pernah diunggah sebagai \"{{judul}}\". Pastikan ini bukan unggahan ganda.",
+    "lihatDataset": "Lihat dataset itu",
+    "lihatDatasetTerbit": "Lihat dataset yang sudah terbit",
+    "berhasil": {
+      "impor": "Impor selesai: {{jumlah}} baris tersimpan. Periksa ringkasan validasi sebelum menerbitkan.",
+      "terbitkan": "Dataset berhasil diterbitkan dan dibagikan ke {{jumlah}} divisi.",
+      "batalkan": "Dataset dibatalkan.",
+      "tarik": "Dataset ditarik; {{jumlah}} distribusi aktif dicabut."
+    },
+    "konfirmasi": {
+      "terbitkan": {
+        "judul": "Terbitkan Dataset",
+        "pesan": "Terbitkan \"{{judul}}\"? Dataset langsung dibagikan ke {{jumlah}} divisi dengan akses recurring, berlaku 7 hari. Setelah terbit, isinya tidak dapat diubah dan file unggahan dihapus; koreksi dilakukan dengan menarik lalu mengganti dataset."
+      },
+      "batalkan": {
+        "judul": "Batalkan Dataset",
+        "pesan": "Batalkan \"{{judul}}\"? Isi data dan file unggahan akan dihapus. Tindakan ini tidak dapat dibatalkan."
+      },
+      "tarik": {
+        "judul": "Tarik Dataset",
+        "pesan": "Tarik \"{{judul}}\"? Semua divisi langsung tidak bisa mengunduhnya lagi. Isi data tetap disimpan sebagai jejak unduhan. Setelah ditarik, dataset pengganti untuk periode yang sama bisa diterbitkan."
+      },
+      "kembali": {
+        "judul": "Kembali ke Pilih Berkas",
+        "pesan": "Draft \"{{judul}}\" akan dibatalkan dan berkasnya dihapus. Setelah itu Anda bisa memilih berkas lagi."
+      }
+    },
+    "distribusi": {
+      "judul": "Distribusi",
+      "ringkas": "{{aktif}} aktif · {{kedaluwarsa}} kedaluwarsa · {{dicabut}} dicabut"
+    }
+  },
+  "mode": {
+    "recurring": "Otomatis tiap bulan",
+    "sekali": "Satu kali"
+  },
+  "konfirmasi": {
+    "alasan": "Alasan",
+    "alasanInfo": "Wajib, {{min}}–{{maks}} karakter ({{jumlah}} saat ini). Tercatat di audit log."
+  },
+  "distribusi": {
+    "memuat": "Memuat distribusi...",
+    "kosong": "Belum ada distribusi.",
+    "kolom": {
+      "dataset": "Dataset",
+      "divisi": "Divisi",
+      "paket": "Paket Kolom",
+      "mode": "Mode",
+      "tersedia": "Tersedia",
+      "berlaku": "Berlaku Sampai",
+      "status": "Status",
+      "unduhan": "Unduhan"
+    }
+  },
+  "pemberian": {
+    "judul": "Akses Divisi",
+    "penjelasan": "Divisi mana menerima kolom apa. Setiap akses memegang paket kolomnya sendiri, jadi mengubah satu divisi tidak mengubah divisi lain.",
+    "tombolBeri": "Tambah Akses",
+    "memuat": "Memuat akses divisi...",
+    "kosong": "Belum ada akses divisi yang cocok.",
+    "divisiNonaktif": "Divisi nonaktif — tidak menerima dataset baru",
+    "tab": {
+      "pemberian": "Daftar Akses",
+      "distribusi": "Distribusi"
+    },
+    "filter": {
+      "divisi": "Filter divisi",
+      "semuaDivisi": "Semua divisi",
+      "mode": "Filter jenis akses",
+      "semuaMode": "Semua jenis akses",
+      "status": "Filter status",
+      "semuaStatus": "Semua status"
+    },
+    "kolom": {
+      "divisi": "Divisi",
+      "paket": "Paket Kolom",
+      "jenis": "Jenis Akses",
+      "masa": "Masa Berlaku",
+      "status": "Status",
+      "aksi": "Tindakan"
+    },
+    "aksi": {
+      "nonaktifkan": "Nonaktifkan",
+      "aktifkanKembali": "Aktifkan Kembali",
+      "ubah": "Ubah"
+    },
+    "konfirmasi": {
+      "judul": "Nonaktifkan Akses",
+      "pesan": "Nonaktifkan akses {{divisi}}? Data yang sedang bisa diunduh langsung tidak bisa diunduh lagi, dan dataset berikutnya tidak dibagikan.",
+      "judulAktif": "Aktifkan Kembali Akses",
+      "pesanAktif": "Aktifkan kembali akses {{divisi}}? Akses baru dibuat dengan salinan paket kolomnya dan masa berlaku baru. Riwayat penonaktifan tetap tercatat."
+    },
+    "berhasil": {
+      "dicabut": "Akses {{divisi}} dinonaktifkan ({{jumlah}} distribusi aktif ikut dicabut).",
+      "diberikan": "Akses diberikan ke {{jumlah}} divisi; {{distribusi}} divisi langsung bisa mengunduh dataset terbit.",
+      "diaktifkan": "Akses {{divisi}} diaktifkan kembali.",
+      "diubah": "Paket kolom {{divisi}} diperbarui. Berlaku pada unduhan berikutnya."
+    },
+    "form": {
+      "memuat": "Memuat pilihan...",
+      "kembali": "Daftar Akses Divisi",
+      "judul": "Tambah Akses Divisi",
+      "mode": "Cara berbagi",
+      "info": {
+        "recurring": "Setiap kali data bulanan baru diterbitkan, divisi ini otomatis menerimanya dan bisa mengunduh selama 7 hari. Data terbaru yang sudah terbit langsung dibagikan.",
+        "sekali": "Hanya data bulan yang Anda pilih, bisa diunduh selama 7 hari."
+      },
+      "dataset": "Dataset",
+      "pilihDataset": "Pilih dataset terbit",
+      "belumAdaTerbit": "Belum ada dataset terbit.",
+      "divisi": "Nama Divisi",
+      "cariDivisi": "Cari nama atau kode divisi...",
+      "catatan": "Catatan (opsional)",
+      "catatanContoh": "mis. Sesuai nota dinas 12/2026",
+      "simpan": "Tambah Akses ke {{jumlah}} Divisi",
+      "bermasalah": {
+        "recurring_aktif": "{{divisi}} sudah menerima data otomatis tiap bulan.",
+        "distribusi_aktif": "{{divisi}} sudah bisa mengunduh dataset ini."
+      },
+      "judulUbah": "Ubah Akses Divisi",
+      "penjelasan": "Pilih hanya kolom yang benar-benar dibutuhkan divisi (prinsip minimisasi data pribadi).",
+      "pilihDivisi": "Pilih divisi",
+      "divisiTerpilih": "{{jumlah}} divisi dipilih",
+      "pilihField": "Pilih kolom data",
+      "legendaLabel": "Keterangan warna tingkat sensitivitas",
+      "sensitivitas": {
+        "umum": "Sensitivitas Rendah",
+        "pribadi": "Sensitivitas Sedang",
+        "sensitif": "Sensitivitas Tinggi"
+      },
+      "simpanUbah": "Simpan Perubahan",
+      "terkunci": "Divisi dan mode akses tidak bisa diubah. Untuk menggantinya, nonaktifkan akses ini lalu buat akses baru.",
+      "konfirmasi": {
+        "judul": "Simpan Perubahan Paket Kolom",
+        "pesan": "Perubahan hanya berlaku untuk unduhan berikutnya {{divisi}}. Divisi lain tidak terpengaruh, dan unduhan yang sudah terjadi tidak berubah."
+      },
+      "salin": {
+        "tombol": "Salin paket kolom dari divisi lain",
+        "judul": "Salin Paket Kolom",
+        "sumber": "Akses sumber",
+        "pilih": "Pilih akses divisi",
+        "salin": "Salin",
+        "info": "Pilihan field saat ini diganti. Paket hasil salinan berdiri sendiri, jadi perubahan berikutnya tidak saling memengaruhi."
+      },
+      "pilihSemua": "Pilih semua",
+      "kosongkan": "Kosongkan",
+      "jumlahDipilih": "{{terpilih}} dari {{total}} dipilih",
+      "cariField": "Cari kolom…",
+      "daftarField": "Daftar kolom",
+      "jumlahBarisFilter": "{{jumlah}} dari {{total}} pegawai termasuk, dihitung dari {{dataset}}."
+    },
+    "paket": {
+      "jumlah": "{{jumlah}} kolom",
+      "lihat": "{{jumlah}} kolom, lihat daftar kolom {{divisi}}",
+      "judul": "Paket Kolom {{divisi}}",
+      "memuat": "Memuat daftar kolom...",
+      "nonaktif": "Kolom nonaktif, tidak ikut diunduh"
+    },
+    "masa": {
+      "sampaiDicabut": "Berlaku sampai dicabut",
+      "belumAda": "Belum ada dataset terbit",
+      "terbaruSisa": "Dataset terbaru: sisa {{jumlah}} hari",
+      "terbaruKedaluwarsa": "Dataset terbaru: kedaluwarsa",
+      "terbaruDitarik": "Dataset terbaru: ditarik",
+      "sisa": "Sisa {{jumlah}} hari",
+      "kedaluwarsa": "Kedaluwarsa",
+      "ditarik": "Dataset ditarik"
+    }
+  },
+  "dataSaya": {
+    "judul": "Data Siap Unduh",
+    "penjelasan": "Data yang dibagikan ke divisi Anda — data pegawai, LHKPN, atau data lain. Setiap unduhan wajib menyetujui pernyataan kerahasiaan.",
+    "memuat": "Memuat data...",
+    "kosong": "Belum ada data yang bisa diunduh untuk divisi Anda.",
+    "bisaDiunduh": "Data yang bisa diunduh",
+    "jumlahKolom": "{{jumlah}} kolom",
+    "tersedia": "Tersedia {{waktu}}",
+    "berlakuSampai": "Berlaku sampai {{waktu}}",
+    "jumlahUnduhan": "Diunduh {{jumlah}} kali oleh divisi",
+    "sisaHari": "Sisa {{hari}} hari {{jam}} jam",
+    "sisaJam": "Sisa {{jam}} jam {{menit}} menit",
+    "sisaMenit": "Sisa {{menit}} menit",
+    "tombolUnduh": "Unduh",
+    "riwayat": "Riwayat 90 hari terakhir",
+    "dariPermintaan": "Permintaan #{{nomor}}"
+  },
+  "pernyataanModal": {
+    "judul": "Unduh {{judul}}",
+    "judulMemuat": "Unduh Data",
+    "memuat": "Memuat pernyataan...",
+    "pernyataan": "Pernyataan kerahasiaan (versi {{versi}})",
+    "kolom": "{{jumlah}} kolom untuk {{baris}} pegawai",
+    "daftarKolom": "Daftar kolom yang diunduh",
+    "tidakTersedia": "Kolom berikut ada di paket kolom divisi tetapi tidak ada di file periode ini, jadi tidak ikut diunduh: {{kolom}}",
+    "tujuan": "Tujuan penggunaan data",
+    "tujuanBantuan": "Minimal {{min}} karakter, jelaskan untuk apa data ini dipakai.",
+    "setuju": "Saya telah membaca dan menyetujui pernyataan kerahasiaan di atas.",
+    "tombol": "Setuju & Unduh",
+    "mengunduh": "Menyiapkan file...",
+    "berhasil": "File berhasil diunduh. Bukti pernyataan Anda tercatat.",
+    "diperbarui": "Pernyataan baru saja diperbarui oleh Admin HR. Baca teks terbaru lalu centang persetujuan lagi.",
+    "cakupan": "Cakupan data divisi Anda: {{cakupan}}",
+    "langkah1": "Data yang akan Anda terima",
+    "langkah2": "Untuk apa data ini dipakai?",
+    "langkah3": "Setujui pernyataan kerahasiaan",
+    "syaratPanjang": "Minimal {{min}} karakter",
+    "syaratKata": "Minimal 3 kata berbeda",
+    "syaratCentang": "Centang persetujuan di bawah",
+    "belumLengkap": "Lengkapi dulu:",
+    "contohTujuan": "Contoh: Rekonsiliasi data rekening untuk pembayaran insentif kinerja bulan ini",
+    "suksesJudul": "File berhasil diunduh",
+    "suksesIsi": "Cari file {{file}} di folder Unduhan (Downloads) komputer Anda.",
+    "suksesIngat": "Simpan file di tempat aman, pakai hanya untuk tujuan yang Anda tulis, dan hapus bila sudah tidak diperlukan.",
+    "selesai": "Selesai",
+    "sesuaikan": "Sesuaikan isi file (opsional)",
+    "sheet": "Sheet {{nama}}"
+  },
+  "riwayatUnduhan": {
+    "judul": "Riwayat Unduhan",
+    "penjelasanSemua": "Setiap unduhan beserta pernyataan yang disetujui dan tujuan penggunaannya.",
+    "penjelasanDivisi": "Unduhan oleh divisi Anda beserta pernyataan yang disetujui.",
+    "memuat": "Memuat riwayat unduhan...",
+    "kosong": "Belum ada unduhan pada rentang ini.",
+    "filter": {
+      "dari": "Dari tanggal",
+      "sampai": "Sampai tanggal",
+      "divisi": "Divisi",
+      "semuaDivisi": "Semua divisi",
+      "dataset": "Dataset",
+      "semuaDataset": "Semua dataset"
+    },
+    "kolom": {
+      "waktu": "Waktu",
+      "pengguna": "Pengguna",
+      "divisi": "Divisi",
+      "dataset": "Dataset",
+      "kolom": "Kolom",
+      "tujuan": "Tujuan",
+      "aksi": "Aksi"
+    },
+    "aksi": {
+      "detail": "Detail"
+    },
+    "detail": {
+      "judul": "Detail Unduhan",
+      "waktu": "Waktu",
+      "pengguna": "Pengguna",
+      "tujuan": "Tujuan penggunaan",
+      "file": "File",
+      "perangkat": "IP & perangkat",
+      "pernyataan": "Pernyataan yang disetujui (versi {{versi}}, {{bahasa}})",
+      "kolom": "Kolom yang diunduh ({{jumlah}} kolom, {{baris}} baris)"
+    },
+    "lihatRekap": "Lihat Rekap",
+    "judulSaya": "Riwayat Unduhan Saya",
+    "penanda": {
+      "difilter": "Disaring",
+      "tersamar": "Ada kolom tersamar",
+      "terenkripsi": "Terenkripsi"
+    }
+  },
+  "pernyataan": {
+    "judul": "Template Pernyataan",
+    "penjelasan": "Teks yang wajib disetujui sebelum mengunduh; setiap perubahan disimpan sebagai versi baru.",
+    "memuat": "Memuat pernyataan...",
+    "tombolBaru": "Buat Versi Baru",
+    "daftarVersi": "Daftar versi pernyataan",
+    "versi": "Versi {{versi}}",
+    "dariSistem": "Sistem",
+    "dipakai": "Dipakai {{jumlah}} unduhan",
+    "teksId": "Bahasa Indonesia",
+    "teksEn": "Bahasa Inggris",
+    "berhasil": "Versi {{versi}} aktif untuk unduhan berikutnya.",
+    "form": {
+      "judul": "Versi Baru (Versi {{versi}})",
+      "isi_id": "Teks Bahasa Indonesia",
+      "isi_en": "Teks Bahasa Inggris",
+      "aturan": "Minimal {{min}} karakter ({{jumlah}} sekarang).",
+      "simpan": "Terbitkan Versi"
+    },
+    "konfirmasi": {
+      "judul": "Terbitkan Versi Baru",
+      "pesan": "Versi {{versi}} akan menggantikan versi aktif untuk unduhan berikutnya."
+    }
+  },
+  "audit": {
+    "judul": "Jejak Aktivitas",
+    "penjelasan": "Jejak semua aktivitas di PRISM. Hanya bisa dilihat; tidak ada yang dapat diubah atau dihapus.",
+    "memuat": "Memuat audit log...",
+    "kosong": "Tidak ada aktivitas pada rentang dan filter ini.",
+    "sistem": "Sistem",
+    "kolom": {
+      "waktu": "Waktu",
+      "pengguna": "Pengguna",
+      "aksi": "Aksi",
+      "objek": "Objek",
+      "ip": "IP"
+    },
+    "filter": {
+      "dari": "Dari tanggal",
+      "sampai": "Sampai tanggal",
+      "bantuanTanggal": "Tanggal kosong = 7 hari terakhir. Rentang paling lama 366 hari.",
+      "semuaAksi": "Semua aksi",
+      "aksiDipilih": "{{jumlah}} aksi dipilih",
+      "cariAksi": "Cari aksi",
+      "pengguna": "Pengguna",
+      "semuaPengguna": "Semua pengguna",
+      "objek": "Jenis objek",
+      "semuaObjek": "Semua jenis objek"
+    },
+    "detail": {
+      "kodeAksi": "Kode aksi",
+      "metadata": "Metadata",
+      "tanpaMetadata": "Tidak ada metadata."
+    },
+    "aksi": {
+      "login": "Login",
+      "login_gagal": "Login gagal",
+      "logout": "Logout",
+      "password_diganti": "Password diganti",
+      "password_direset": "Password direset",
+      "user_dibuat": "Pengguna dibuat",
+      "user_diubah": "Pengguna diubah",
+      "user_diaktifkan": "Pengguna diaktifkan",
+      "user_dinonaktifkan": "Pengguna dinonaktifkan",
+      "divisi_dibuat": "Divisi dibuat",
+      "divisi_diubah": "Divisi diubah",
+      "divisi_diseed": "Data awal divisi dibuat",
+      "divisi_diaktifkan": "Divisi diaktifkan",
+      "divisi_dinonaktifkan": "Divisi dinonaktifkan",
+      "kolom_dibuat": "Kolom dibuat",
+      "kolom_diubah": "Kolom diubah",
+      "kolom_diaktifkan": "Kolom diaktifkan",
+      "kolom_dinonaktifkan": "Kolom dinonaktifkan",
+      "kolom_alias_ditambah": "Alias kolom ditambah",
+      "kolom_alias_dihapus": "Alias kolom dihapus",
+      "dataset_diunggah": "Dataset diunggah",
+      "dataset_diimpor": "Dataset diimpor",
+      "dataset_dilihat": "Isi dataset dilihat",
+      "dataset_diterbitkan": "Dataset diterbitkan",
+      "dataset_dibatalkan": "Dataset dibatalkan",
+      "dataset_ditarik": "Dataset ditarik",
+      "akses_diberikan": "Akses diberikan",
+      "akses_dicabut": "Akses dicabut",
+      "akses_diaktifkan_kembali": "Akses diaktifkan kembali",
+      "paket_kolom_dibuat": "Paket kolom dibuat",
+      "paket_kolom_diubah": "Paket kolom diubah",
+      "akses_selesai": "Akses selesai",
+      "distribusi_dibuat": "Distribusi dibuat",
+      "distribusi_kedaluwarsa": "Distribusi kedaluwarsa",
+      "data_diunduh": "Data diunduh",
+      "unduh_ditolak": "Unduhan ditolak",
+      "pernyataan_template_dibuat": "Versi pernyataan dibuat",
+      "agregasi_dilihat": "Ringkasan agregat dilihat",
+      "data_dataset_dimusnahkan": "Isi dataset dimusnahkan (retensi)",
+      "kamus_dihapus": "Kamus istilah dihapus",
+      "kamus_ditambah": "Kamus istilah ditambah",
+      "kualitas_dikonfirmasi": "Temuan kualitas dikonfirmasi",
+      "permintaan_diajukan": "Permintaan data diajukan",
+      "permintaan_dibatalkan": "Permintaan data dibatalkan",
+      "permintaan_disetujui": "Permintaan data disetujui",
+      "permintaan_ditolak": "Permintaan data ditolak",
+      "template_unduh_dihapus": "Template unduh dihapus",
+      "template_unduh_disimpan": "Template unduh disimpan",
+      "lembar_dibuat": "Jenis data dibuat",
+      "lembar_diubah": "Jenis data diubah",
+      "lembar_diaktifkan": "Jenis data diaktifkan",
+      "lembar_dinonaktifkan": "Jenis data dinonaktifkan",
+      "lembar_kunci_diubah": "Kolom NIP jenis data diubah",
+      "lembar_alias_ditambah": "Nama sheet lain ditambah",
+      "lembar_alias_dihapus": "Nama sheet lain dihapus"
+    },
+    "objek": {
+      "User": "Pengguna",
+      "Divisi": "Divisi",
+      "MasterKolom": "Master Kolom",
+      "Dataset": "Dataset",
+      "PemberianAkses": "Pemberian Akses",
+      "Distribusi": "Distribusi",
+      "PernyataanUnduhan": "Bukti Unduhan",
+      "PernyataanTemplate": "Template Pernyataan",
+      "Lembar": "Jenis Data"
+    }
+  },
+  "beranda": {
+    "selamatDatang": "Halo, {{nama}}",
+    "admin": {
+      "datasetTerakhir": "Dataset terakhir",
+      "lihatDataset": "Lihat detail",
+      "belumAdaDataset": "Belum ada data. Mulai dengan mengunggah file Excel bulan ini.",
+      "unggah": "Unggah Data",
+      "beriAkses": "Beri Akses",
+      "perluDitinjau": "{{jumlah}} kolom baru dari unggahan belum ditinjau klasifikasinya (sementara Tinggi).",
+      "tinjau": "Tinjau sekarang",
+      "semuaDitinjau": "Semua kolom sudah ditinjau klasifikasinya.",
+      "prioritas": "Aksi prioritas",
+      "prioritasJudul": "Unggah file Excel bulan ini",
+      "prioritasIsi": "Data pegawai, LHKPN, atau data lain. Setelah diimpor dan diterbitkan, data dibagikan ke divisi sesuai paket kolomnya.",
+      "formatUnggah": "Format yang didukung: .xlsx (maks. 100 MB, boleh banyak sheet)"
+    },
+    "pimpinan": {
+      "bukaRekap": "Buka Rekap",
+      "riwayat": "Riwayat Unduhan",
+      "laporanJudul": "Laporan lengkap",
+      "laporanIsi": "Rincian per divisi dan per orang, siapa yang sudah mengunduh, dan untuk apa."
+    },
+    "pic": {
+      "dataSaya": "Data Siap Unduh",
+      "siapDiunduh": "{{jumlah}} data siap diunduh",
+      "belumAda": "Belum ada data yang bisa diunduh",
+      "bukaDataSaya": "Lihat data siap unduh",
+      "segeraBerakhir": "Segera berakhir (kurang dari 48 jam)",
+      "dataTerbaru": "Data terbaru untuk divisi Anda",
+      "unduhSekarang": "Unduh sekarang",
+      "lainnya": "+ {{jumlah}} data lain juga siap diunduh",
+      "belumAdaJudul": "Belum ada data untuk diunduh",
+      "belumAdaIsi": "Admin HR membagikan data pegawai setiap bulan. Anda akan mendapat notifikasi (ikon lonceng) begitu data siap.",
+      "diunduhDivisi": "Sudah diunduh {{jumlah}} kali oleh divisi Anda",
+      "belumDiunduh": "Belum diunduh oleh divisi Anda",
+      "permintaanAktif": "{{jumlah}} permintaan data Anda sedang ditinjau Admin HR.",
+      "lihatPermintaan": "Lihat status"
+    },
+    "subjudul": {
+      "admin_hr": "Kelola dan bagikan data kepegawaian PLN dengan aman, tertib, dan terkontrol.",
+      "pimpinan": "Pantau distribusi dan unduhan data pegawai di seluruh divisi.",
+      "pic_divisi": "Data yang dibagikan ke divisi Anda ada di sini."
+    },
+    "stat": {
+      "dataset": "Data bulanan yang sudah terbit",
+      "datasetNilai": "{{jumlah}} Dataset",
+      "datasetKet": "Siap diunduh oleh divisi yang berwenang",
+      "divisi": "Divisi punya akses",
+      "divisiNilai": "{{jumlah}} Divisi",
+      "divisiKet": "Termasuk {{contoh}}",
+      "divisiKosong": "Belum ada pemberian akses aktif",
+      "unduhan": "Unduhan 7 hari terakhir",
+      "unduhanNilai": "{{jumlah}} Kali",
+      "unduhanKet": "Setiap unduhan tercatat lengkap dengan tujuannya",
+      "satuanDataset": "bulan",
+      "satuanDivisi": "Divisi",
+      "satuanUnduhan": "kali"
+    },
+    "aktivitas": {
+      "judul": "Aktivitas terakhir",
+      "penjelasan": "Siapa yang baru mengunggah, menerbitkan, membagikan, dan mengunduh data.",
+      "kosong": "Belum ada aktivitas.",
+      "rincian": "Lihat rincian",
+      "semua": "Lihat semua riwayat aktivitas",
+      "versi": "versi {{versi}}",
+      "aksi": {
+        "data_diunduh": "mengunduh",
+        "dataset_diunggah": "mengunggah dataset",
+        "dataset_diterbitkan": "menerbitkan",
+        "dataset_dibatalkan": "membatalkan dataset",
+        "dataset_ditarik": "menarik dataset",
+        "akses_diberikan": "memberi akses kepada",
+        "akses_dicabut": "mencabut akses",
+        "pernyataan_template_dibuat": "menerbitkan pernyataan kerahasiaan",
+        "permintaan_diajukan": "mengajukan permintaan data",
+        "permintaan_disetujui": "menyetujui permintaan data",
+        "permintaan_ditolak": "menolak permintaan data"
+      }
+    },
+    "permintaanMenunggu": "{{jumlah}} permintaan data menunggu keputusan",
+    "anomali": "{{jumlah}} unduhan tidak biasa dalam 30 hari terakhir",
+    "panduan": {
+      "pic_divisi": [
+        {
+          "judul": "Lihat data yang siap diunduh",
+          "isi": "Setiap bulan Admin HR membagikan data pegawai terbaru untuk divisi Anda.",
+          "tombol": "Buka"
+        },
+        {
+          "judul": "Tulis tujuan & setujui pernyataan",
+          "isi": "Sebelum mengunduh, tulis untuk apa data dipakai dan setujui untuk menjaga kerahasiaannya."
+        },
+        {
+          "judul": "Unduh dalam 7 hari",
+          "isi": "File Excel tersimpan di folder Unduhan komputer Anda. Simpan di tempat aman."
+        },
+        {
+          "judul": "Butuh data lain? Ajukan permintaan",
+          "isi": "Tulis kebutuhan Anda dengan bahasa biasa, Admin HR akan menyetujui atau menolak.",
+          "tombol": "Ajukan"
+        }
+      ],
+      "admin_hr": [
+        {
+          "judul": "Unggah file Excel bulanan",
+          "isi": "Ekspor data pegawai dari SAP, lalu unggah filenya di sini.",
+          "tombol": "Unggah"
+        },
+        {
+          "judul": "Periksa lalu terbitkan",
+          "isi": "PRISM memeriksa kolom dan kualitas data. Setelah terbit, divisi bisa mengunduh.",
+          "tombol": "Lihat data"
+        },
+        {
+          "judul": "Atur akses divisi",
+          "isi": "Tentukan kolom apa saja yang diterima setiap divisi.",
+          "tombol": "Atur akses"
+        },
+        {
+          "judul": "Tanggapi permintaan data",
+          "isi": "Setujui atau tolak permintaan PIC; saran syaratnya sudah disiapkan.",
+          "tombol": "Buka"
+        }
+      ],
+      "pimpinan": [
+        {
+          "judul": "Lihat ringkasan pembagian data",
+          "isi": "Divisi mana yang sudah dan belum mengunduh data bulan ini.",
+          "tombol": "Buka ringkasan"
+        },
+        {
+          "judul": "Periksa unduhan tak biasa",
+          "isi": "Unduhan dengan pola yang perlu dicek, misalnya malam hari.",
+          "tombol": "Periksa"
+        },
+        {
+          "judul": "Telusuri jejak aktivitas",
+          "isi": "Siapa melakukan apa dan kapan, lengkap dan tidak bisa diubah.",
+          "tombol": "Buka"
+        }
+      ],
+      "judul": "Mulai dari sini",
+      "penjelasan": "Langkah utama untuk peran Anda, dari awal sampai selesai.",
+      "sembunyikan": "Sembunyikan panduan",
+      "tampilkan": "Tampilkan panduan langkah demi langkah",
+      "langkah": "Langkah {{nomor}}"
+    },
+    "pintasan": {
+      "judul": "Yang bisa Anda lakukan",
+      "katalog": {
+        "judul": "Lihat hak data saya",
+        "isi": "Kolom apa saja yang boleh diterima divisi Anda dan artinya."
+      },
+      "permintaan": {
+        "judul": "Minta data tambahan",
+        "isi": "Ajukan kebutuhan data di luar yang biasa Anda terima."
+      },
+      "riwayat": {
+        "judul": "Riwayat unduhan saya",
+        "isi": "Semua file yang pernah Anda unduh beserta tujuannya."
+      }
+    },
+    "tren": {
+      "judul": "Unduhan per bulan",
+      "penjelasan": "Jumlah file yang diunduh semua divisi, 6 bulan terakhir.",
+      "ringkasan": "Unduhan per bulan: {{daftar}}"
+    },
+    "tindakan": {
+      "judul": "Perlu tindakan Anda",
+      "beres": "Semua beres — tidak ada yang menunggu tindakan Anda.",
+      "permintaan": {
+        "judul": "{{jumlah}} permintaan data menunggu keputusan",
+        "isi": "PIC divisi menunggu jawaban. PRISM sudah menyiapkan saran syaratnya, Anda tinggal memeriksa.",
+        "tombol": "Tinjau permintaan",
+        "isiPimpinan": "Sedang menunggu keputusan Admin HR. Anda bisa melihat isi permintaannya.",
+        "tombolPimpinan": "Lihat permintaan"
+      },
+      "anomali": {
+        "judul": "{{jumlah}} unduhan tidak biasa (30 hari)",
+        "isi": "Misalnya diunduh malam hari atau berkali-kali dalam satu jam. Unduhan tetap sah, cukup dicek.",
+        "tombol": "Periksa",
+        "isiPimpinan": "Misalnya diunduh malam hari atau berkali-kali dalam satu jam. Unduhan tetap sah; layak dicek bersama Admin HR."
+      },
+      "kolom": {
+        "judul": "{{jumlah}} kolom belum ditinjau tingkat kerahasiaannya",
+        "isi": "Tentukan apakah kolom tersebut Rendah, Sedang, atau Tinggi sebelum dibagikan.",
+        "tombol": "Tinjau kolom"
+      },
+      "terbit": {
+        "judul": "{{judul}} sudah diunggah tapi belum diterbitkan",
+        "isi": "Divisi belum bisa mengunduhnya. Periksa hasil validasi lalu terbitkan.",
+        "tombol": "Lanjutkan"
+      },
+      "judulPimpinan": "Perlu perhatian"
+    }
+  },
+  "rekap": {
+    "judul": "Rekap",
+    "penjelasan": "Pemantauan distribusi dan unduhan data. Klik nama divisi atau pengguna untuk melihat riwayat unduhannya.",
+    "memuat": "Memuat rekap...",
+    "kosong": "Belum ada dataset terbit.",
+    "belumMengunduh": "Belum mengunduh",
+    "ringkasan": {
+      "datasetTerbaru": "Data terbaru yang terbit",
+      "terbitPada": "Terbit {{waktu}} · {{baris}} baris",
+      "sudahUnduh": "Divisi sudah mengunduh",
+      "dariTotal": "{{sudah}} dari {{total}}",
+      "belumUnduh": "{{jumlah}} belum mengunduh · {{aktif}} masih bisa mengunduh",
+      "unduhan30": "Unduhan 30 hari terakhir",
+      "semuaDataset": "Dari semua data bulanan",
+      "penggunaAktif": "Pengguna aktif",
+      "akunAktif": "Akun yang dapat login"
+    },
+    "tab": {
+      "divisi": "Per Divisi",
+      "pengguna": "Per Individu"
+    },
+    "filter": {
+      "dataset": "Dataset",
+      "dari": "Dari tanggal",
+      "sampai": "Sampai tanggal",
+      "bantuanTanggal": "Tanggal kosong = 30 hari terakhir."
+    },
+    "kosongTab": {
+      "divisi": "Dataset ini belum dibagikan ke divisi mana pun.",
+      "pengguna": "Belum ada unduhan pada rentang ini."
+    },
+    "kolomDivisi": {
+      "divisi": "Divisi",
+      "paket": "Paket Kolom",
+      "status": "Status",
+      "berlakuSampai": "Berlaku Sampai",
+      "unduhan": "Unduhan",
+      "terakhir": "Pengunduh Terakhir"
+    },
+    "kolomPengguna": {
+      "pengguna": "Pengguna",
+      "divisi": "Divisi",
+      "unduhan": "Unduhan",
+      "dataset": "Dataset Berbeda",
+      "terakhir": "Unduhan Terakhir"
+    }
+  },
+  "layout": {
+    "tagline": "Personnel Records Information Sharing & Management",
+    "ciutkanMenu": "Ciutkan menu",
+    "lebarkanMenu": "Lebarkan menu",
+    "lewatiKeKonten": "Lewati ke konten utama",
+    "menu": "Menu",
+    "bukaMenu": "Buka menu",
+    "tutupMenu": "Tutup menu"
+  },
+  "auth": {
+    "portal": "Portal internal PT PLN (Persero)",
+    "lencana": "Distribusi data pegawai PLN Pusat",
+    "judul": "Distribusi data pegawai yang <sorot>aman</sorot>, <sorot>terkontrol</sorot>, dan akuntabel.",
+    "deskripsi": "Satu pintu untuk membagikan data pegawai bulanan ke divisi: setiap divisi hanya menerima kolom sesuai kewenangannya, setiap unduhan didahului pernyataan kerahasiaan, dan seluruh aktivitas tercatat.",
+    "fitur": {
+      "kolom": {
+        "judul": "Hanya kolom yang dibutuhkan",
+        "isi": "Setiap divisi hanya menerima kolom data yang sesuai kewenangannya, dan data pribadi bisa disamarkan."
+      },
+      "audit": {
+        "judul": "Semua aktivitas tercatat",
+        "isi": "Siapa mengunduh apa, kapan, dan untuk apa tercatat otomatis, dan catatannya tidak bisa diubah atau dihapus."
+      },
+      "pernyataan": {
+        "judul": "Pernyataan Kerahasiaan",
+        "isi": "Setiap unduhan wajib menyetujui pernyataan kerahasiaan dan mengisi tujuan penggunaan. Akses data berlaku terbatas waktu."
+      }
+    },
+    "hakCipta": "© {{tahun}} PT PLN (Persero) — PRISM"
+  },
+  "kategoriKolom": {
+    "alamat_kontak": "Alamat & Kontak",
+    "data_pribadi": "Data Pribadi",
+    "data_tambahan": "Data Tambahan (ADT)",
+    "disiplin": "Disiplin",
+    "identitas_organisasi": "Identitas & Organisasi Dasar",
+    "jenjang_posisi": "Jenjang, Grade & Posisi",
+    "metadata": "Metadata Sistem/Proses",
+    "payroll": "Payroll & Keuangan",
+    "riwayat_kepegawaian": "Riwayat & Status Kepegawaian",
+    "struktur_organisasi": "Struktur Organisasi (Hierarki)",
+    "lainnya": "Lainnya"
+  },
+  "tahapUnggah": {
+    "label": "Tahapan unggah dataset",
+    "tahap": "Tahap {{nomor}}",
+    "pilihBerkas": "Pilih Berkas Excel",
+    "validasiKolom": "Cek & Validasi Kolom",
+    "selesai": "Selesai",
+    "kembali": "Kembali",
+    "lanjut": "Lanjut"
+  },
+  "selesaiUnggah": {
+    "siap": "Data berhasil diimpor",
+    "terbit": "Diterbitkan ke {{jumlah}} divisi",
+    "jumlahBaris": "Baris data",
+    "kolomTerpetakan": "Kolom terpetakan",
+    "temuan": "Temuan validasi",
+    "aturAkses": "Atur Akses Divisi",
+    "lihatDetail": "Lihat detail dataset",
+    "jumlahPegawai": "Pegawai (data pokok)"
+  },
+  "notifikasi": {
+    "label": "Notifikasi",
+    "labelBelumDibaca": "Notifikasi, {{jumlah}} belum dibaca",
+    "judul": "Notifikasi",
+    "bacaSemua": "Tandai semua dibaca",
+    "kosong": "Belum ada notifikasi.",
+    "baru": "Baru",
+    "jenis": {
+      "dataset_tersedia": "Data {{judul}} siap diunduh divisi Anda sampai {{berlaku}}.",
+      "akses_segera_berakhir": "Akses {{judul}} berakhir {{berlaku}} dan divisi Anda belum mengunduhnya.",
+      "akses_dicabut": "Salah satu akses data divisi Anda telah dicabut oleh Admin HR.",
+      "dataset_ditarik": "Dataset {{judul}} ditarik Admin HR; unduhan untuk dataset ini dihentikan.",
+      "permintaan_baru": "Permintaan #{{nomor}} ({{jenisPermintaan}}) dari {{divisi}} menunggu keputusan.",
+      "permintaan_disetujui": "Permintaan #{{nomor}} ({{jenisPermintaan}}) disetujui.",
+      "permintaan_ditolak": "Permintaan #{{nomor}} ({{jenisPermintaan}}) ditolak. Lihat alasannya di Permintaan Saya.",
+      "anomali_unduhan": "Unduhan oleh {{nama}} ({{divisi}}) ditandai: {{anomali}}."
+    }
+  },
+  "filter": {
+    "judul": "Batasi pegawai yang dibagikan (opsional)",
+    "tidakAdaKolom": "Belum ada kolom yang ditandai dapat difilter.",
+    "semuaBaris": "Semua pegawai ikut dibagikan.",
+    "atau": "atau",
+    "dan": "dan",
+    "kelompokKe": "Kelompok syarat {{nomor}}",
+    "labelKelompok": "Label kelompok (mis. kriteria dari permintaan)",
+    "hapusKelompok": "Hapus kelompok {{nomor}}",
+    "kolom": "Kolom",
+    "operator": "Operator",
+    "op": {
+      "sama": "sama dengan",
+      "mengandung": "mengandung"
+    },
+    "nilaiDipilih": "Nilai terpilih untuk {{kolom}}",
+    "hapusNilai": "Hapus {{nilai}}",
+    "tambahNilai": "Tambah nilai",
+    "pilihNilai": "Pilih atau ketik nilai",
+    "ketikPotongan": "Ketik potongan kata",
+    "tambah": "Tambah",
+    "hapusSyarat": "Hapus syarat",
+    "tambahSyaratDan": "Tambah syarat (DAN)",
+    "tambahKelompokAtau": "Tambah kelompok (ATAU)",
+    "tambahKelompok": "Tambah batasan",
+    "saranNilai": "Saran nilai",
+    "nilaiTidakAda": "“{{nilai}}” tidak ada di data. Pilih dari saran.",
+    "lewatSinonim": "cocok dengan “{{frasa}}”"
+  },
+  "sesuaikan": {
+    "judul": "Sesuaikan isi file",
+    "tutup": "Tutup",
+    "opsional": "Opsional",
+    "pakaiTemplate": "Pakai template",
+    "pilihTemplate": "Pilih template…",
+    "kolom": "Kolom ({{jumlah}} dari {{total}})",
+    "tersamar": "Tersamar",
+    "filter": "Saring baris",
+    "menghitung": "Menghitung jumlah baris…",
+    "jumlahBaris": "File akan berisi {{jumlah}} baris.",
+    "simpanSebagai": "Simpan pengaturan sebagai template",
+    "contohNama": "Mis. Rekap LHKPN bulanan",
+    "simpanTemplate": "Simpan",
+    "templateTersimpan": "Template “{{nama}}” disimpan.",
+    "templateGagal": "Template gagal disimpan."
+  },
+  "agregasi": {
+    "judul": "Ringkasan jumlah pegawai",
+    "hitung": "Hitung",
+    "tombol": "Ringkasan",
+    "bantuan": "Lihat jumlah pegawai per kelompok tanpa mengunduh data per orang",
+    "penjelasan": "Hanya jumlah pegawai per kelompok, tanpa data per orang. Kelompok berisi kurang dari {{ambang}} orang tidak ditampilkan angkanya agar tidak dapat dikenali. Tercatat di audit log.",
+    "tidakAdaKolom": "Paket divisi Anda tidak memuat kolom yang dapat diringkas.",
+    "kelompokkan": "Kelompokkan menurut",
+    "laluPer": "Lalu per (opsional)",
+    "tanpa": "—",
+    "total": "Total {{jumlah}} pegawai",
+    "jumlah": "Jumlah",
+    "disembunyikan": "Disembunyikan karena kelompok terlalu kecil"
+  },
+  "katalog": {
+    "judul": "Hak Data Saya",
+    "penjelasan": "Data yang menjadi kewenangan divisi Anda, arti setiap kolom, dan cakupan pegawainya.",
+    "ajukan": "Ajukan permintaan",
+    "kesegaran": "Data terbaru: periode {{periode}}, diterbitkan {{waktu}}.",
+    "kewenangan": "Kewenangan divisi saat ini",
+    "belumAda": "Divisi Anda belum memiliki akses data.",
+    "dariPermintaan": "Dari permintaan",
+    "cakupan": "Pegawai yang termasuk",
+    "semuaBaris": "Semua pegawai",
+    "daftarKolom": "Daftar kolom",
+    "kolom": "Kolom",
+    "arti": "Arti",
+    "sensitivitas": "Sensitivitas",
+    "butuhLain": "Butuh data lain?",
+    "butuhLainPenjelasan": "Tuliskan kebutuhan Anda dengan kata-kata sendiri. Admin HR mencocokkannya dengan data yang tersedia dan memutuskan."
+  },
+  "permintaan": {
+    "judulSaya": "Permintaan Saya",
+    "penjelasanSaya": "Ajukan akses data baru, perpanjangan, perubahan cakupan, atau pencabutan ke Admin HR.",
+    "ajukan": "Ajukan permintaan",
+    "kosong": "Belum ada permintaan dari divisi Anda.",
+    "kriteria": "Kriteria pegawai",
+    "tujuan": "Tujuan penggunaan",
+    "alasanTolak": "Alasan penolakan",
+    "disetujuiInfo": "Disetujui. Data dapat diunduh di menu Dataset Tersedia.",
+    "batalkan": "Batalkan permintaan",
+    "terkirim": "Permintaan #{{nomor}} terkirim ke Admin HR.",
+    "formJudul": "Ajukan permintaan data",
+    "kirim": "Kirim permintaan",
+    "jenisLabel": "Jenis permintaan",
+    "jenis": {
+      "akses_baru": "Akses baru",
+      "perpanjangan": "Perpanjangan",
+      "perubahan_cakupan": "Perubahan cakupan",
+      "pencabutan": "Pencabutan"
+    },
+    "jenisInfo": {
+      "akses_baru": "Data yang belum menjadi kewenangan divisi. Tuliskan kebutuhan Anda dengan kata-kata sendiri.",
+      "perpanjangan": "Akses yang sudah berakhir sebelum sempat diunduh. Diberikan kembali 7 hari untuk dataset yang sama.",
+      "perubahan_cakupan": "Tambah/kurangi data atau ubah kriteria pegawai pada akses yang sudah ada.",
+      "pencabutan": "Akses yang tidak lagi dibutuhkan divisi."
+    },
+    "kebutuhan": "Kebutuhan",
+    "kebutuhanContoh": "Mis. Data LHKPN",
+    "datasetTerbaru": "Dataset terbit terbaru",
+    "pilihDistribusi": "Akses yang diperpanjang",
+    "pilihAkses": "Akses divisi",
+    "jumlahKolom": "{{jumlah}} kolom",
+    "alasan": "Alasan",
+    "status": {
+      "menunggu": "Menunggu",
+      "disetujui": "Disetujui",
+      "ditolak": "Ditolak",
+      "dibatalkan": "Dibatalkan"
+    },
+    "judulKotak": "Kotak Permintaan",
+    "penjelasanKotak": "Semua permintaan akses, perpanjangan, perubahan cakupan, dan pencabutan dari PIC divisi.",
+    "saringStatus": "Saring status",
+    "semua": "Semua",
+    "kotakKosong": "Tidak ada permintaan.",
+    "nomor": "No.",
+    "statusLabel": "Status",
+    "diajukan": "Diajukan",
+    "kembali": "Kembali ke Kotak Permintaan",
+    "judulDetail": "Permintaan #{{nomor}} — {{jenis}}",
+    "distribusiAsal": "Akses yang diperpanjang",
+    "kolomDiminta": "Kolom diminta",
+    "diputuskan": "Diputuskan oleh {{nama}}, {{waktu}}",
+    "keputusanJudul": "Keputusan Admin HR",
+    "jumlahBaris": "{{jumlah}} dari {{total}} pegawai pada {{dataset}} memenuhi syarat.",
+    "tolak": "Tolak",
+    "setujui": "Setujui",
+    "tolakJudul": "Tolak permintaan",
+    "tolakPesan": "PIC akan menerima notifikasi beserta alasan penolakan.",
+    "setujuiJudul": "Setujui permintaan",
+    "setujuiPesan": {
+      "akses_baru": "{{divisi}} akan menerima akses dengan kolom & syarat baris di atas. Setiap unduhan tetap wajib pernyataan.",
+      "perpanjangan": "{{divisi}} akan menerima akses 7 hari lagi untuk dataset yang sama dengan paket & syarat semula.",
+      "perubahan_cakupan": "Paket kolom & syarat baris akses {{divisi}} akan diganti. Berlaku untuk unduhan berikutnya.",
+      "pencabutan": "Akses {{divisi}} akan dicabut beserta hak unduh yang masih berlaku."
+    },
+    "berhasilSetujui": "Permintaan #{{nomor}} disetujui.",
+    "dataDiminta": "Data yang dibutuhkan",
+    "dataLabel": "Data yang dibutuhkan",
+    "dataBantuan": "Tulis dengan kata-kata sendiri, satu per isian atau dipisah koma, mis. “nama”, “tgl lahir”, “email kantor”.",
+    "dataContoh": "Ketik lalu Enter",
+    "kriteriaLabel": "Kriteria pegawai (opsional)",
+    "kriteriaBantuan": "Pegawai mana yang dibutuhkan, mis. “manager atas”, “fungsional pengadaan”. Antar-kriteria dibaca ATAU. Kosongkan bila semua pegawai.",
+    "kriteriaContoh": "Ketik kriteria lalu Enter",
+    "dicocokkanAdmin": "Admin HR mencocokkan tulisan Anda dengan data yang tersedia, lalu menentukan kolom & pegawai yang dibagikan.",
+    "saranJudul": "Saran pencocokan otomatis",
+    "saranPenjelasan": "Tulisan PIC dicocokkan dengan nama kolom, kamus istilah, dan nilai data (tahan salah ketik & singkatan). Hanya saran — periksa sebelum menyetujui.",
+    "kolomTakDitemukan": "Tidak ada kolom yang mirip. Cari manual di daftar kolom di bawah.",
+    "syaratTakDitemukan": "Tidak ditemukan padanan di data. Susun syarat secara manual.",
+    "kataTakTerpetakan": "Kata yang tidak ditemukan: {{kata}}. Tidak dimasukkan otomatis — tambahkan manual bila sesuai.",
+    "syaratSudahDiisi": "Kriteria yang cocok sepenuhnya sudah dimasukkan ke editor syarat baris di bawah."
+  },
+  "samarkan": {
+    "judul": "Kolom yang disamarkan",
+    "penjelasan": "Nilai tetap terlihat formatnya tetapi bagian tengahnya diganti bintang, mis. 32************01.",
+    "label": "Samarkan {{nama}}"
+  },
+  "kamus": {
+    "judul": "Kamus Istilah",
+    "penjelasan": "Istilah sehari-hari PIC dan artinya di data: sinonim kata (“mgr” → manajer), istilah kolom (“tgl lahir” → Birth date), atau nilai (“pejabat” → Jenjang = MANAJEMEN ATAS). Dipakai pencocokan otomatis permintaan.",
+    "jenis": "Jenis",
+    "sinonim": "Sinonim",
+    "pemetaan": "Istilah nilai",
+    "frasa": "Frasa",
+    "frasaContoh": "Mis. asman",
+    "ganti": "Dibaca sebagai",
+    "gantiContoh": "Mis. asisten manajer",
+    "nilai": "Nilai",
+    "tambah": "Tambah",
+    "cari": "Cari frasa",
+    "kosong": "Kamus masih kosong.",
+    "artinya": "Artinya",
+    "sumber": "Sumber",
+    "aksi": "Aksi",
+    "sumberNilai": {
+      "manual": "Manual",
+      "koreksi": "Koreksi Admin",
+      "awal": "Bawaan"
+    },
+    "hapus": "Hapus {{frasa}}",
+    "istilahKolom": "Istilah kolom",
+    "kolomArti": "kolom {{kolom}}"
+  },
+  "anomali": {
+    "judul": "Unduhan Tak Biasa & Integritas",
+    "penjelasan": "Unduhan yang ditandai perlu ditinjau. Penanda tidak memblokir unduhan.",
+    "rantaiUtuh": "Rantai hash audit log utuh ({{jumlah}} baris terverifikasi).",
+    "rantaiRusak": "Rantai hash audit log RUSAK di {{jumlah}} titik. Segera laporkan ke admin server.",
+    "saring": "Jenis penanda",
+    "kosong": "Tidak ada unduhan yang ditandai.",
+    "waktu": "Waktu",
+    "pengguna": "Pengguna",
+    "dataset": "Dataset",
+    "penanda": "Penanda",
+    "jenis": {
+      "setelah_reset_password": "Segera setelah reset password",
+      "tujuan_berulang": "Tujuan disalin persis",
+      "lonjakan_unduhan": "Lonjakan unduhan",
+      "luar_jam_kerja": "Di luar jam kerja"
+    }
+  },
+  "kualitas": {
+    "judul": "Pemeriksaan kualitas data",
+    "dibandingkan": "Dibandingkan dengan {{judul}} ({{periode}}).",
+    "tanpaPembanding": "Belum ada dataset terbit sebelumnya untuk dibandingkan.",
+    "bersih": "Tidak ada temuan.",
+    "sudahDikonfirmasi": "Temuan dikonfirmasi oleh {{nama}}, {{waktu}}: “{{alasan}}”",
+    "perluKonfirmasi": "Ada temuan kritis. Periksa lalu konfirmasi sebelum menerbitkan.",
+    "konfirmasi": "Konfirmasi temuan",
+    "pemisahanTugas": "Pemisahan tugas aktif: konfirmasi & terbit harus oleh Admin HR selain pengunggah.",
+    "konfirmasiJudul": "Konfirmasi temuan kualitas",
+    "konfirmasiPesan": "Jelaskan mengapa dataset tetap layak diterbitkan. Alasan tercatat di audit log.",
+    "dimusnahkan": "Isi baris dataset ini telah dimusnahkan sesuai kebijakan retensi ({{waktu}}). Metadata & bukti unduhan tetap tersimpan.",
+    "tingkat": {
+      "kritis": "Kritis",
+      "peringatan": "Peringatan",
+      "info": "Info"
+    },
+    "pola": {
+      "nik_npwp": "NIK/NPWP",
+      "npwp": "NPWP",
+      "telepon": "nomor HP",
+      "email": "email"
+    },
+    "temuan": {
+      "JUMLAH_BARIS_BERUBAH": "Jumlah baris berubah {{persen}}% ({{sebelum}} → {{sesudah}}) dibanding file sejenis sebelumnya.",
+      "NIP_HILANG": "{{jumlahTeks}} NIP periode sebelumnya tidak ada di file ini ({{persen}}%).",
+      "NIP_BARU": "{{jumlahTeks}} NIP baru dibanding periode sebelumnya.",
+      "KETERISIAN_TURUN": "Kolom {{kolom}} turun keterisiannya dari {{sebelum}}% menjadi {{sesudah}}%.",
+      "POLA_SENSITIF": "Kolom {{kolom}} (klasifikasi {{klasifikasi}}) berisi pola {{pola}} pada {{persen}}% nilainya. Pertimbangkan klasifikasi Tinggi."
+    }
+  },
+  "dampak": {
+    "ditambah": "Kolom ditambah: {{kolom}}",
+    "dihapus": "Kolom dihapus: {{kolom}}",
+    "sensitif": "{{jumlah}} kolom berklasifikasi Tinggi ditambahkan.",
+    "samaranDibuka": "Penyamaran dibuka untuk: {{kolom}}",
+    "baris": "Jumlah baris: {{sebelum}} → {{sesudah}}",
+    "terdampak": "Berlaku pada {{distribusi}} akses aktif untuk {{pic}} PIC."
+  },
+  "bantuan": {
+    "tanya": {
+      "pic_divisi": [
+        {
+          "tanya": "Kenapa tombol Unduh tidak ada?",
+          "jawab": "Masa unduh 7 hari sudah habis, atau data bulan ini belum diterbitkan Admin HR. Anda akan mendapat notifikasi begitu data baru siap."
+        },
+        {
+          "tanya": "Kenapa beberapa angka ditutup bintang (****)?",
+          "jawab": "Kolom itu disamarkan untuk melindungi data pribadi. Bila benar-benar butuh nilai lengkap, ajukan permintaan data dengan alasannya."
+        },
+        {
+          "tanya": "Apakah harus menulis tujuan setiap kali mengunduh?",
+          "jawab": "Ya. Tujuan dan persetujuan dicatat untuk setiap unduhan, termasuk unduhan ulang, sebagai bukti bahwa data dipakai sesuai keperluan."
+        },
+        {
+          "tanya": "Saya butuh kolom yang tidak ada di file. Bagaimana?",
+          "jawab": "Buka Permintaan Saya, lalu ajukan permintaan. Tulis kebutuhan Anda dengan bahasa biasa, misalnya \"data manajer atas untuk LHKPN\"."
+        }
+      ],
+      "admin_hr": [
+        {
+          "tanya": "Bagaimana kalau file yang diunggah salah?",
+          "jawab": "Buka data tersebut lalu pilih Tarik. Divisi tidak bisa mengunduhnya lagi, dan Anda bisa mengunggah file yang benar untuk bulan yang sama."
+        },
+        {
+          "tanya": "Apa bedanya \"Otomatis tiap bulan\" dan \"Satu kali\"?",
+          "jawab": "Otomatis: divisi menerima setiap data bulanan baru. Satu kali: hanya satu bulan tertentu, cocok untuk keperluan khusus."
+        },
+        {
+          "tanya": "Apakah saran dari PRISM pada permintaan selalu benar?",
+          "jawab": "Tidak selalu. Saran dibuat dengan mencocokkan kata dengan isi data. Periksa jumlah pegawai yang termasuk sebelum menyetujui; Anda bisa mengubah syaratnya."
+        }
+      ],
+      "pimpinan": [
+        {
+          "tanya": "Apakah unduhan tak biasa berarti pelanggaran?",
+          "jawab": "Belum tentu. Itu penanda pola yang layak dicek, misalnya unduhan malam hari. Lihat tujuan yang ditulis pengunduh sebelum menyimpulkan."
+        },
+        {
+          "tanya": "Bisakah jejak aktivitas diubah?",
+          "jawab": "Tidak. Jejak aktivitas hanya bisa ditambah, tidak bisa diubah atau dihapus, dan keutuhannya diperiksa otomatis."
+        }
+      ]
+    },
+    "judul": "Bantuan",
+    "penjelasan": "Panduan singkat memakai PRISM dan arti istilah yang sering muncul.",
+    "caraPakai": "Cara memakai PRISM sebagai {{peran}}",
+    "istilahJudul": "Arti istilah",
+    "istilahCari": "Cari istilah…",
+    "istilahKosong": "Istilah tidak ditemukan.",
+    "tanyaJudul": "Pertanyaan yang sering diajukan",
+    "kontakJudul": "Masih butuh bantuan?",
+    "kontakIsi": "Hubungi Admin HR di kantor pusat. Sebutkan nama Anda, divisi, dan halaman yang sedang Anda buka.",
+    "tampilkanPanduan": "Tampilkan lagi panduan di Dashboard",
+    "panduanDitampilkan": "Panduan akan tampil lagi di Dashboard."
+  },
+  "istilah": {
+    "apaItu": "Apa itu {{istilah}}?",
+    "dataPegawai": {
+      "judul": "Data Excel bulanan",
+      "arti": "Satu file Excel untuk satu bulan: data seluruh pegawai hasil ekspor SAP, LHKPN, atau data lain. Admin HR mengunggahnya lalu membagikannya ke divisi sesuai haknya."
+    },
+    "otomatis": {
+      "judul": "Otomatis tiap bulan",
+      "arti": "Divisi menerima data baru setiap bulan tanpa perlu diatur ulang. Setiap kiriman bisa diunduh selama 7 hari."
+    },
+    "sekali": {
+      "judul": "Satu kali",
+      "arti": "Divisi hanya menerima data satu bulan tertentu, misalnya untuk keperluan khusus. Bisa diunduh selama 7 hari."
+    },
+    "kolom": {
+      "judul": "Kolom data",
+      "arti": "Satu jenis keterangan pegawai, misalnya NIP, nama, jabatan, atau nomor telepon. Divisi hanya menerima kolom yang benar-benar dibutuhkan."
+    },
+    "batasan": {
+      "judul": "Batasi pegawai",
+      "arti": "Bila diisi, divisi hanya menerima pegawai yang memenuhi syarat, misalnya hanya jenjang Manajemen Atas. Bila kosong, semua pegawai ikut."
+    },
+    "samarkan": {
+      "judul": "Disamarkan",
+      "arti": "Sebagian isi kolom ditutup bintang, misalnya 08********38, agar data pribadi tidak terbaca utuh namun tetap bisa dicocokkan."
+    },
+    "pernyataan": {
+      "judul": "Pernyataan kerahasiaan",
+      "arti": "Janji tertulis untuk menjaga data, wajib disetujui setiap kali mengunduh. Persetujuan Anda dicatat bersama waktu dan tujuan unduhan."
+    },
+    "masaBerlaku": {
+      "judul": "Masa unduh",
+      "arti": "Data bisa diunduh selama 7 hari sejak dibagikan. Setelah itu tombol unduh hilang sampai data bulan berikutnya terbit."
+    },
+    "klasifikasi": {
+      "judul": "Tingkat kerahasiaan",
+      "arti": "Rendah, Sedang, atau Tinggi. Makin tinggi, makin pribadi isinya (mis. NIK, rekening) dan makin hati-hati membagikannya."
+    },
+    "terbit": {
+      "judul": "Terbit",
+      "arti": "Data sudah diperiksa dan dibagikan ke divisi yang berhak. Sebelum terbit, divisi belum bisa melihatnya."
+    },
+    "jejak": {
+      "judul": "Jejak aktivitas",
+      "arti": "Catatan otomatis siapa melakukan apa dan kapan (login, unggah, unduh, ubah akses). Catatan ini tidak bisa diubah atau dihapus siapa pun."
+    },
+    "takBiasa": {
+      "judul": "Unduhan tak biasa",
+      "arti": "Unduhan yang polanya perlu dicek, misalnya malam hari, berkali-kali dalam satu jam, atau tujuannya disalin persis. Unduhan tetap sah; ini hanya penanda."
+    },
+    "permintaan": {
+      "judul": "Permintaan data",
+      "arti": "Cara PIC meminta data di luar yang biasa diterima. Admin HR menyetujui atau menolak, dan PRISM membantu menerjemahkan permintaan menjadi syarat yang tepat."
+    },
+    "pic": {
+      "judul": "PIC divisi",
+      "arti": "Petugas yang ditunjuk divisi untuk menerima dan mengunduh data pegawai atas nama divisinya."
+    },
+    "saranMirip": {
+      "judul": "Saran kemiripan",
+      "arti": "Saat mengunggah, PRISM menandai judul kolom atau nama sheet baru yang mirip dengan yang sudah ada (mis. “Tgl Lahir” ~ “Tanggal Lahir”). Hanya saran; Admin yang memutuskan."
+    },
+    "jenisData": {
+      "judul": "Jenis data (sheet)",
+      "arti": "Satu sheet di file Excel, misalnya Data Pegawai, Riwayat Diklat, atau LHKPN. Setiap jenis data punya kolomnya sendiri dan dikenali dari nama sheet-nya. File tidak harus berisi Data Pegawai."
+    }
+  },
+  "toast": {
+    "aksesDisimpan": "Akses divisi disimpan",
+    "permintaanDisetujui": "Permintaan disetujui",
+    "permintaanDitolak": "Permintaan ditolak",
+    "permintaanTerkirim": "Permintaan terkirim",
+    "permintaanTerkirimIsi": "Admin HR akan meninjaunya. Anda mendapat notifikasi saat ada keputusan.",
+    "datasetTerbit": "Data diterbitkan",
+    "datasetTerbitIsi": "Divisi yang berhak sudah bisa mengunduhnya.",
+    "gagal": "Belum berhasil"
+  },
+  "tema": {
+    "label": "Tema tampilan",
+    "terang": "Terang",
+    "gelap": "Gelap",
+    "sistem": "Ikuti perangkat"
+  }
+}

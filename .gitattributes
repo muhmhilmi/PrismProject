@@ -1,0 +1,7 @@
+# File yang dijalankan di dalam container Linux harus tetap LF walau di-checkout di Windows
+# (core.autocrlf=true akan mengubahnya menjadi CRLF dan "/bin/sh^M" gagal dijalankan).
+*.sh text eol=lf
+Dockerfile text eol=lf
+*.dockerignore text eol=lf
+deploy/** text eol=lf
+docker-compose*.yml text eol=lf

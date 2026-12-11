@@ -1,0 +1,73 @@
+# PRISM production container for Railway.
+# Build context: repository root (/) with RAILWAY_DOCKERFILE_PATH=backend/Dockerfile.railway
+# Database: Supabase PostgreSQL (Session pooler). Panduan: docs/DEPLOYMENT-RAILWAY-VERCEL.md
+# The root package.json is intentionally NOT used; Railway must build this Dockerfile.
+
+FROM dunglas/frankenphp:1-php8.5-trixie
+
+RUN php -r 'if (version_compare(PHP_VERSION, "8.5.12", "<")) { fwrite(STDERR, "PRISM requires PHP >= 8.5.12; found ".PHP_VERSION.PHP_EOL); exit(1); }'
+
+ENV APP_ENV=production \
+    APP_DEBUG=false \
+    LOG_CHANNEL=stderr \
+    PORT=8080 \
+    XDG_CONFIG_HOME=/tmp/caddy-config \
+    XDG_DATA_HOME=/tmp/caddy-data
+
+# PHP extensions needed by Laravel, PostgreSQL, Excel/PhpSpreadsheet and queue workers.
+# mbstring & opcache sudah bawaan PHP 8.5 di image ini, jadi tidak dipasang ulang.
+RUN install-php-extensions \
+      pdo_pgsql \
+      zip \
+      gd \
+      intl \
+      pcntl \
+      bcmath \
+    && apt-get update \
+    && apt-get install -y --no-install-recommends supervisor \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
+
+WORKDIR /app
+
+# Install production dependencies first to improve Docker layer caching.
+COPY backend/composer.json backend/composer.lock ./
+RUN composer install \
+      --no-dev \
+      --no-scripts \
+      --no-interaction \
+      --no-progress \
+      --prefer-dist \
+      --optimize-autoloader
+
+COPY backend/ ./
+
+RUN composer dump-autoload \
+      --no-dev \
+      --optimize \
+      --classmap-authoritative \
+      --no-scripts \
+    && php artisan package:discover --ansi \
+    && mkdir -p \
+      storage/app/private \
+      storage/framework/cache/data \
+      storage/framework/sessions \
+      storage/framework/views \
+      storage/logs \
+      bootstrap/cache \
+    && chown -R www-data:www-data storage bootstrap/cache
+
+# Reuse the project's production PHP limits (100 MB application upload limit).
+COPY deploy/php/php.ini ${PHP_INI_DIR}/conf.d/zz-prism.ini
+COPY deploy/railway/Caddyfile /etc/caddy/Caddyfile
+COPY deploy/railway/supervisord.conf /etc/supervisor/conf.d/prism.conf
+COPY deploy/railway/entrypoint.sh /usr/local/bin/prism-railway-entrypoint
+COPY deploy/railway/tutup-data-api.php /usr/local/share/prism/tutup-data-api.php
+
+RUN chmod 0755 /usr/local/bin/prism-railway-entrypoint
+
+EXPOSE 8080
+
+ENTRYPOINT ["/usr/local/bin/prism-railway-entrypoint"]
+CMD ["/usr/bin/supervisord", "-n", "-c", "/etc/supervisor/supervisord.conf"]

@@ -1,0 +1,24 @@
+# Data pegawai tidak boleh masuk Git
+*.xlsx
+*.xls
+*.csv
+data/
+data-demo/
+# Sertifikat & env deploy (rahasia)
+frontend/.env*
+!frontend/.env.example
+deploy/certs/
+/.env
+backend.env
+deploy/backup-uji/
+deploy/certbot-webroot/*
+!deploy/certbot-webroot/README.txt
+
+# Sisa layanan Python (dihapus di v4)
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# composer.phar yang diunduh otomatis oleh npm start
+.alat/

@@ -1,0 +1,122 @@
+# PRISM produksi (PRD Bagian 27). Jalankan dari folder repo (mis. /opt/prism):
+#   docker compose build && docker compose up -d
+# Butuh dua file rahasia di folder ini (contoh di deploy/): .env (variabel compose) dan
+# backend.env (variabel Laravel). Langkah lengkap: docs/DEPLOYMENT.md
+name: prism
+
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "5"
+
+x-backend: &backend
+  build:
+    context: .
+    dockerfile: backend/Dockerfile
+  image: prism-app:${PRISM_IMAGE_TAG:-latest}
+  env_file: backend.env
+  environment:
+    # Koneksi DB diambil dari .env compose agar password tidak ditulis dua kali
+    DB_CONNECTION: pgsql
+    DB_HOST: db
+    DB_PORT: "5432"
+    DB_DATABASE: ${POSTGRES_DB:?isi POSTGRES_DB di .env}
+    DB_USERNAME: ${POSTGRES_USER:?isi POSTGRES_USER di .env}
+    DB_PASSWORD: ${POSTGRES_PASSWORD:?isi POSTGRES_PASSWORD di .env}
+  volumes:
+    - storage:/var/www/html/storage
+  networks: [prism_net]
+  depends_on:
+    db:
+      condition: service_healthy
+  restart: unless-stopped
+  logging: *logging
+
+services:
+  nginx:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    image: prism-nginx:${PRISM_IMAGE_TAG:-latest}
+    ports:
+      - "${PRISM_HTTP_PORT:-80}:80"
+      - "${PRISM_HTTPS_PORT:-443}:443"
+    environment:
+      PRISM_HTTPS_REDIRECT_PORT: ${PRISM_HTTPS_REDIRECT_PORT:-}
+    volumes:
+      - ${TLS_CERT_PATH:?isi TLS_CERT_PATH di .env}:/etc/nginx/certs/prism.crt:ro
+      - ${TLS_KEY_PATH:?isi TLS_KEY_PATH di .env}:/etc/nginx/certs/prism.key:ro
+      # Webroot certbot (Let's Encrypt) — kosong bila sertifikat dari IT
+      - ./deploy/certbot-webroot:/var/www/certbot:ro
+    networks: [prism_net]
+    depends_on: [app]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/healthz"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    logging: *logging
+
+  app:
+    <<: *backend
+    healthcheck:
+      # Request FastCGI langsung ke /up (cek Laravel + DB); gagal bila status 4xx/5xx
+      test:
+        - CMD-SHELL
+        - >-
+          out=$$(REQUEST_METHOD=GET SCRIPT_NAME=/up REQUEST_URI=/up
+          SCRIPT_FILENAME=/var/www/html/public/index.php
+          cgi-fcgi -bind -connect 127.0.0.1:9000) && ! printf '%s' "$$out" | grep -q '^Status: [45]'
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
+
+  scheduler:
+    <<: *backend
+    command: ["php", "artisan", "schedule:work"]
+    healthcheck:
+      test: ["CMD", "pgrep", "-f", "schedule:work"]
+      interval: 60s
+      timeout: 5s
+      retries: 3
+
+  # Addendum v3: impor file Excel besar (puluhan sheet) di latar belakang, dengan progres per sheet.
+  # Storage dibagi dengan app (file unggahan sementara). --timeout harus < DB_QUEUE_RETRY_AFTER (1900).
+  worker:
+    <<: *backend
+    command: ["php", "-d", "memory_limit=512M", "artisan", "queue:work", "--tries=1", "--timeout=1800", "--sleep=3", "--memory=512"]
+    # Memberi waktu impor yang sedang berjalan untuk selesai saat container dihentikan
+    stop_grace_period: 60s
+    healthcheck:
+      test: ["CMD", "pgrep", "-f", "queue:work"]
+      interval: 60s
+      timeout: 5s
+      retries: 3
+
+  db:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    # Tidak ada "ports": PostgreSQL hanya bisa dihubungi dari jaringan internal compose
+    volumes:
+      - pgdata:/var/lib/postgresql
+    networks: [prism_net]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    logging: *logging
+
+networks:
+  prism_net:
+
+volumes:
+  storage:
+  pgdata:
